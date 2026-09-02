@@ -1,0 +1,426 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第3回 生成AIチュートリアル — 比呂美さん</title><style>
+
+:root{--blue:#123a63;--blue2:#1d5f99;--bg:#f3f6fb;--card:#fff;--text:#1f2937;--muted:#64748b;--green:#166534;--greenbg:#e8f5e9;--border:#dbe4ef;--quote:#2f6f9f}*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;background:var(--bg);color:var(--text);line-height:1.85}.header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:white;text-align:center;padding:2.6rem 1rem 2.2rem}.header h1{font-size:clamp(1.5rem,4vw,2.35rem);margin:0 0 .5rem}.header .meta{opacity:.92}.container{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem}.card,.content section,.content>blockquote,.content>p,.content>ul,.content>ol,.content>table,.content>pre{background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.06);padding:1.4rem;margin:0 0 1.15rem}.content h1{display:none}.content h2{margin:2rem 0 1rem;color:var(--blue);border-left:6px solid var(--blue2);padding-left:.7rem}.content h3{margin:1.5rem 0 .7rem;color:#334155}.content p{background:transparent;border:0;box-shadow:none;padding:0;margin:.7rem 0}.content ul,.content ol{padding-left:2.2rem}.content blockquote{border-left:6px solid var(--quote);background:#f8fbff}.content blockquote p:first-child{font-weight:700;color:var(--quote)}mark, .content strong{color:#0f3d63}.infographic-card{text-align:center;padding:1rem}.infographic-card img{max-width:100%;height:auto;border-radius:10px}.audio-callout{background:var(--greenbg);border:1px solid #86efac;border-left:6px solid var(--green);border-radius:12px;padding:1.4rem;margin-bottom:1.2rem}.audio-callout .callout-title{font-weight:700;color:var(--green);font-size:1.1rem}.audio-callout audio{width:100%;margin-top:.8rem}table{width:100%;border-collapse:collapse}th,td{border:1px solid var(--border);padding:.55rem;vertical-align:top}th{background:#eef6ff}pre{overflow:auto;background:#0f172a;color:#e2e8f0}.footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:2rem}a{color:#0f5e9c}.session-card{display:block;text-decoration:none;color:inherit;background:white;border:1px solid var(--border);border-radius:14px;padding:1.4rem;margin:1rem 0;box-shadow:0 1px 4px rgba(15,23,42,.08)}.badge{display:inline-block;background:#e0f2fe;color:#075985;padding:.2rem .6rem;border-radius:999px;font-size:.82rem}.session-card h2{margin:.6rem 0;color:var(--blue)}.nav{margin-bottom:1rem}.nav a{display:inline-block;background:white;border:1px solid var(--border);border-radius:999px;padding:.35rem .8rem;text-decoration:none}.video-callout{background:#eef6ff;border:1px solid #93c5fd;border-left:6px solid var(--blue2);border-radius:12px;padding:1.4rem;margin-bottom:1.2rem}.video-callout .callout-title{font-weight:700;color:var(--blue);font-size:1.1rem}.drive-video-wrap{position:relative;width:100%;padding-top:56.25%;margin-top:1rem;background:#0f172a;border-radius:10px;overflow:hidden}.drive-video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-link{margin:.7rem 0 0}
+
+</style></head><body><header class="header"><h1>第3回 生成AIチュートリアル</h1><div class="meta">比呂美さん｜ChatGPTデスクトップアプリ導入とWorkによるファイル整理｜2026年9月2日｜osAKen.ai</div></header><main class="container"><div class="nav"><a href="index.html">← 目次へ戻る</a> <a href="第2回生成AIチュートリアル.html">第2回を見る</a></div><section class="card infographic-card"><img src="assets/第3回生成AIチュートリアル_infographic.png" alt="第3回生成AIチュートリアル インフォグラフィック"></section><section class="audio-callout"><div class="callout-title">🎧 Podcast版で聴く</div><div class="callout-desc">NotebookLM Audio Overview が、第3回の要点を対談形式で解説します。</div><audio controls src="assets/第3回生成AIチュートリアル_podcast.mp3"></audio></section><article class="content">
+<h1 id="第3回-生成aiチュートリアル-ホテル住まいから一軒家へchatgptデスクトップアプリ導入とworkによるmacファイル整理の実践">第3回 生成AIチュートリアル — 「ホテル住まい」から「一軒家」へ：ChatGPTデスクトップアプリ導入とWorkによるMacファイル整理の実践</h1>
+<h3 id="参加者">参加者</h3>
+<ul>
+<li><strong>長田（コーチ）</strong></li>
+<li><strong>比呂美さん（受講者／NPO法人あっとオーティズム）</strong></li>
+<li>※Ikumiさんは今回不参加（言及なし）</li>
+<li>※過去回：<a href="第0回生成AIチュートリアル.html">第0回</a> ｜ <a href="第1回生成AIチュートリアル.html">第1回</a> ｜ <a href="第2回生成AIチュートリアル.html">第2回</a></li>
+</ul>
+<blockquote>
+<p>[!abstract] 概要・特記事項 - <strong>実施形態と記録の特性</strong>: 今回は予定の行き違い等によりZoomではなく急遽「LINE電話」にて実施。一次資料はZoom純正の話者分離文字起こしではなく、長田がLINE通話をしながら自身のスマートフォン等で音声入力（自動文字起こし）を用いてメモに書き留めた記録である。そのため、話者ラベルは文脈からAIが後付けで判定しており、セッション冒頭（挨拶・世間話等）に欠損がある（「で、それがすごい大変だから」から開始）。なお、終盤の挨拶・日程調整・請求確認まで記録されているため、本編内容はほぼ全体を網羅している。 - <strong>本セッションの要点</strong>: 1. <strong>メンタルモデルの変革</strong>: 「比呂美さんの質問のやり方は全て正しい」という大前提の共有と、迷った時に「他のやり方を提案して」と聞くプロンプト技法。 2. <strong>回答スタイルの恒久記憶</strong>: 「簡潔・箇条書き」をChatGPTの前提（メモリ）として設定。 3. <strong>個人情報保護の誤解解消</strong>: クリップボードを活用したログ残存防止と、AIへの保管・整理委託の考え方。 4. <strong>デスクトップアプリ（Apple Silicon版）の導入</strong>: Safariブラウザ版からMacローカル環境へ移行。MacBook Pro（Apple M5 Pro / メモリ48GB）の本来のパワーを解放する土台を構築。 5. <strong>Work機能による実ファイル自動整理</strong>: デスクトップの散乱項目（144項目）からOffice一時ファイル131個を安全に退避し、スクリーンショット7枚の内容をAIが画像認識して分かりやすい日本語名へ一括リネーム。 6. <strong>「ホテル住まい」から「一軒家」へのたとえ</strong>: 初期設定（アクセス権限許可等）の心理的負担の理由づけと今後の作業効率化への展望。</p>
+</blockquote>
+<hr />
+<h2 id="前回第2回からの宿題報告">🔁 前回（第2回）からの宿題報告</h2>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 29%" />
+<col style="width: 23%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">対象者</th>
+<th style="text-align: left;">宿題項目</th>
+<th style="text-align: center;">判定</th>
+<th style="text-align: left;">今回の状況・言及</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>比呂美さん</strong></td>
+<td style="text-align: left;">TypelessをLINEかメモで1回使ってみる</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回の会話では言及なし</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">ChatGPTに「短く答えて」と指示してみる</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: left;">「文章が長すぎる」「簡潔に箇条書きで答えてほしい」という課題感を共有。ChatGPTのメモリに恒久記憶させる方針を実践・確認。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">ChatGPTデスクトップアプリで、Mac内のファイル探しを1回試す</td>
+<td style="text-align: center;">△</td>
+<td style="text-align: left;">アプリ未導入だったことが判明したため、本セッション中にインストールから設定、Workによるファイル整理までを一気通貫で実施。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">TimeTreeや予定管理で、最近困った具体例を1つメモしておく</td>
+<td style="text-align: center;">△</td>
+<td style="text-align: left;">宿題としての直接報告はなかったが、「今日は予定表に入っていなかった」という実例が発生し、予定管理の課題が再浮現。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">ファイルが見つからず困った具体例を1つメモしておく</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: left;">デスクトップの散らかり（144項目）、8月17日フォルダの一括退避状態、ダウンロードフォルダ（3,430項目）の現状を共有し、実作業へ移行。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ikumiさん</strong></td>
+<td style="text-align: left;">Typelessを普段のLINE・メモで使ってみる</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">不参加のため言及なし</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Wixで「毎回更新している場所」を3つ書き出す</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">不参加のため言及なし</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Wix更新で「面倒だな」と思う作業を1つ選ぶ</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">不参加のため言及なし</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>長田</strong></td>
+<td style="text-align: left;">TimeTreeとAI連携の整理・持ち帰り</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回はデスクトップアプリ導入とファイル整理に集中したため次回以降へ持ち越し</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">予定管理とファイル管理の困りごとを具体例から聞く</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: left;">ファイル管理の現場課題（デスクトップ・ダウンロードの肥大化）を直接ヒアリングし解決に着手</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Wix更新作業の棚卸し</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">Ikumiさん同席回へ持ち越し</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="chatgptへの質問方法とメンタルモデル比呂美さんのやり方は全て正しい">1. ChatGPTへの質問方法とメンタルモデル：「比呂美さんのやり方は全て正しい」</h2>
+<ul>
+<li><strong>報告・相談（比呂美さん）</strong>: 読むのが大変な資料をパシャパシャ写真に撮ってChatGPTに送り、「これ何て書いてあるの？」「問い7は1・2・3のどれを選べばいい？」と聞いているが、自分で調べてから聞くべきなのか、こんな聞き方でいいのか不安に感じていた。</li>
+<li><strong>コーチング・助言（長田）</strong>: &gt; [!quote] 長田の発言 &gt; 「僕の考え方は、比呂美さんがやってることは全て正しいので。正しいというのが大前提なので、その上で『あ、こうやったらもっと良くなるかな』って気づいたり、進めていくべきです。何が正しいか正しくないかは自分がやろうと思ってやるのがいい」</li>
+<li><strong>改善のアクション</strong>: 自分のやり方に迷いがある時は、ChatGPTに対して「こう思うけれど、他に良いやり方があれば提案して」と問いかける技法を伝授。AIに別解を出させることで視野を広げる進め方を共有した。</li>
+</ul>
+<hr />
+<h2 id="回答スタイルのカスタマイズ簡潔箇条書きを恒久記憶メモリさせる">2. 回答スタイルのカスタマイズ：「簡潔・箇条書き」を恒久記憶（メモリ）させる</h2>
+<ul>
+<li><strong>現状の悩み（比呂美さん）</strong>: 回答の文章が長すぎて読むのが疲れる。「そうじゃない、その答えじゃない」と修正を指示するのも億劫になる。</li>
+<li><strong>解決策（長田）</strong>: ChatGPTの基本姿勢（メモリ機能）として「私は簡潔で要点だけを書いてもらうのが一番理解しやすい。箇条書きで答えてほしい。これを最も大事なこととして覚えて」と一度教え込ませることを提案。個別のプロンプトで毎回指示しなくても、常に比呂美さん好みのトーン＆マナーで出力される土台を作った。</li>
+</ul>
+<hr />
+<h2 id="chatgptのタスク機能と制限5個上限への戸惑い">3. ChatGPTの「タスク機能」と制限（5個上限）への戸惑い</h2>
+<ul>
+<li><strong>疑問（比呂美さん）</strong>: ChatGPTが「タスクとして登録しておきます」と言い出し、昨日は「タスクはあとプラス5個までです」と言われて「タスクって何？これ以上頼むなら課金が必要なの？」と混乱した。</li>
+<li><strong>長田の分析</strong>: 「タイマーでできそうなくだらないリマインド」などをChatGPTのタスクやメモリに詰め込みすぎたか、ChatGPT側の挙動（ベータ機能や勘違い）である可能性が高い。何が起きているか長田側で確認・調査することとした。</li>
+</ul>
+<hr />
+<h2 id="chat対話とwork作業の役割分担とライブラリフォルダの構造">4. Chat（対話）とWork（作業）の役割分担とライブラリ（フォルダ）の構造</h2>
+<ul>
+<li><strong>疑問（比呂美さん）</strong>: 「チャットとWorkはどう違うの？」「たくさんスクショを読ませたのに『覚えてない』と言われるのはなぜ？」</li>
+<li><strong>解説（長田）</strong>:
+<ul>
+<li><strong>Chat（チャット）</strong>: 「対話相手」であり、その場のやり取りを主目的とするため、自発的に過去の大量資料を記憶・保存し続けるわけではない。</li>
+<li><strong>Work（プロジェクト）</strong>: 「作業・書類作成」を行うモード。</li>
+<li><strong>資料の覚えさせ方</strong>: ライブラリ（フォルダ/プロジェクト）を作り、そこに写真や書類を格納する。ChatGPTに「このフォルダの中を見て」と指示して初めて、AIは指定された場所を見に行く。</li>
+<li><strong>部下への指示と同じ</strong>: スクショをアップする際も「私が後から見分けがつくように名前をつけておいて」と頼めば、AIがファイル名のリネームまで代行してくれる。</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="個人情報の取り扱いと流出不安の解消クリップボードの活用">5. 個人情報の取り扱いと流出不安の解消：クリップボードの活用</h2>
+<ul>
+<li><strong>比呂美さんの不安</strong>: 「個人情報は入れないで」とAIに言われたり、NPOの利用者（子ども）の氏名や生年月日が入った書類を読ませていいのか迷っていた。</li>
+<li><strong>長田によるセキュリティと実務の整理</strong>:
+<ul>
+<li>個人情報流出を恐れすぎて資料を渡さないと、そもそも事務代行として仕事にならない。</li>
+<li>チャット欄に直接パスワードや個人情報をベタ貼りすると履歴（ログ）に残り、万が一のアカウント漏洩時にリスクとなるが、<strong>クリップボード経由（一時処理）</strong>で渡せばログに残らず安全に処理できる。</li>
+<li>流出の最大の原因は「USBやカバンを駅や空港に置き忘れる」「関係者が持ち出す」といった物理的・人間的ミスであり、AIのセキュアな作業環境から外部に漏れる心配は基本的にない。</li>
+<li>むしろ「カオスなデスクトップから人間が誤送信するリスク」の方が高いため、「最も安全な場所にあなたが整理・保管して」とAIに任せてしまう方が合理的である。</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="chatgptデスクトップアプリの導入実演apple-silicon-m5-pro">6. ChatGPTデスクトップアプリの導入実演（Apple Silicon / M5 Pro）</h2>
+<ul>
+<li><strong>現状の確認</strong>: Safariブラウザ版で作業していたため、Mac内のファイルやFinderをAIが直接操作・参照できない状態（「画面共有・スクショをください」とAIが要求してくる状態）だった。</li>
+<li><strong>マシンスペックの確認</strong>:
+<ul>
+<li>比呂美さんのMac: <strong>MacBook Pro 14インチ / Apple M5 Proチップ / メモリ48GB</strong> という極めて高いプロ仕様スペック（長田いわく「レクサスの5000cc・時速300km出るモンスターマシン」）。</li>
+<li>Intel版ではなく<strong>Apple Silicon版</strong>のChatGPTデスクトップアプリを選択・ダウンロード（<code>Codex.dmg</code> / 約641.7MBのインストーラー）。</li>
+</ul></li>
+<li><strong>初期セットアップ</strong>: アプリケーションフォルダへのドラッグ＆ドロップ、アクセス権限（ダウンロードフォルダ、ローカルネットワーク等）の許可、Googleアカウント（個人の同一メアド）でのサインインを完了。初期設定ウィザードの細かなアンケートは「家具の配置決めと同じで後からで良い」としてスキップした。</li>
+</ul>
+<hr />
+<h2 id="work機能によるデスクトップ整理の実践131個の一時ファイル退避スクショ7枚のリネーム">7. Work機能によるデスクトップ整理の実践（131個の一時ファイル退避＆スクショ7枚のリネーム）</h2>
+<p>デスクトップアプリの「Work」モードを使い、プロジェクト「デスクトップ整理本番」を立ち上げてMac内の実ファイル整理を実行。</p>
+<ol type="1">
+<li><strong>現状スキャンの結果</strong>:
+<ul>
+<li>デスクトップ：<strong>144項目</strong>（うち131項目がWord/Excel等の一時ファイル、7枚がスクリーンショット）</li>
+<li>書類フォルダ：<strong>205項目</strong></li>
+<li>ダウンロードフォルダ：<strong>3,430項目</strong>（30年間一度も捨てたことがない状態）</li>
+</ul></li>
+<li><strong>AIによる安全な整理手順の提案と実行</strong>:
+<ul>
+<li>削除は行わず、<code>デスクトップ整理_20260902</code> 内の「整理待ちフォルダー」へ一時ファイル131個を退避。</li>
+<li>デスクトップ上に残る可視項目を<strong>144項目から7項目へ激減</strong>させた。</li>
+</ul></li>
+<li><strong>スクリーンショット7枚の内容認識・日本語リネーム</strong>:
+<ul>
+<li>AIが画像内容（Microsoftサインインエラー画面、職員状況調査フォーム、プロジェクト作成画面等）を自動解析。</li>
+<li><code>日付_サービス名_画面の内容.png</code> の形式で、個人情報（メアド等）を含まない検索しやすいファイル名に一括変換して保存。</li>
+</ul></li>
+<li><strong>Office一時ファイルの確認</strong>:
+<ul>
+<li>移動されたフォルダがFinder上で空に見える件について、AIが「Macの不可視ファイル／キャッシュの可能性」「Office終了後に安全に削除可能」と診断。</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="環境設定のたとえ話ブラウザ版ホテル住まいデスクトップアプリ一軒家">8. 環境設定のたとえ話：「ブラウザ版＝ホテル住まい、デスクトップアプリ＝一軒家」</h2>
+<ul>
+<li><strong>疲労感のケア（比呂美さん）</strong>: 初期設定やアクセス許可の連続で「頭がいっぱい、疲れた」と吐露。</li>
+<li><strong>長田の解説</strong>: &gt; [!quote] 長田の発言 &gt; 「今まではブラウザの中で相談してたんで、ホテルみたいなもんですね。行けば全部整ってる。でもデスクトップのChatGPTになると、今度は一軒家を買ったみたいなんです。家具を揃えて、電気やガスの申し込みをして、お手伝いさんを雇うようなもの。だから疲れるし時間がかかる。家を買った時しかやらない非日常業務ですが、これをやっておかないと次へ進めないんです」</li>
+<li>比呂美さんも「大阪ガスに電話したような感覚でした。ずっとホテル住まいだったことに気づけてよかった」と納得。</li>
+</ul>
+<hr />
+<h2 id="通話形式line電話の振り返りと次回調整">9. 通話形式（LINE電話）の振り返りと次回調整</h2>
+<ul>
+<li>今回はZoomではなくLINE電話で実施。理由は記録に明記されていないが、比呂美さんが「Zoomじゃなくて（すみません）」と謝り、長田が「全然大丈夫でした」と応じるやり取りがあった。</li>
+<li>画面共有ができない音声通話のみの環境だったが、比呂美さんが手元の画面状態を口頭で読み上げ、長田が的確にナビゲートすることでデスクトップアプリ導入とファイル整理を完了できた。</li>
+</ul>
+<hr />
+<h2 id="次回日程の確定">10. 次回日程の確定</h2>
+<ul>
+<li><strong>次回日時</strong>: <strong>2026年9月9日（水）10:00〜11:30</strong> に確定。</li>
+<li>実施形式（Zoomに戻すかLINE電話か）は次回接続時に確認。</li>
+</ul>
+<hr />
+<h2 id="月分レッスンフィーの請求支払い手続き">11. 8月分レッスンフィーの請求・支払い手続き</h2>
+<ul>
+<li>8月分レッスン料金について比呂美さんから確認。</li>
+<li>長田より、マネーフォワード（MFクラウド会計）からメール送付するとともに、見落とし防止のためAI連携によりLINEでも請求書を送付する旨を案内。</li>
+<li>支払方法：銀行口座振込（支払期日：9月末日）。</li>
+</ul>
+<hr />
+<h2 id="本日習得したスキル実践事項">📚 本日習得したスキル・実践事項</h2>
+<ol type="1">
+<li><strong>ChatGPTへの質問マインドセット</strong>
+<ul>
+<li>自分のやり方を肯定しつつ、「他のやり方があれば提案して」と別解を求めるプロンプト技術。</li>
+</ul></li>
+<li><strong>回答スタイルのカスタマイズ（メモリ機能）</strong>
+<ul>
+<li>「簡潔に・箇条書きで」をChatGPTの大前提ルールとして記憶させる方法。</li>
+</ul></li>
+<li><strong>個人情報の安全な取り扱い</strong>
+<ul>
+<li>クリップボード経由での受け渡しによるログ残存防止と、AIへの保管・整理委託の考え方。</li>
+</ul></li>
+<li><strong>Mac環境の把握</strong>
+<ul>
+<li>「このMacについて」からApple Silicon（M5 Proチップ／メモリ48GB）を確認する手順。</li>
+</ul></li>
+<li><strong>ChatGPTデスクトップアプリの導入とセットアップ</strong>
+<ul>
+<li>macOS版インストーラーの展開、Finder/フォルダへのアクセス権限付与、サインインと初期設定スキップ。</li>
+</ul></li>
+<li><strong>ChatGPT Work（プロジェクト）による実ファイル操作</strong>
+<ul>
+<li>デスクトップの散乱ファイル（144項目）からOffice一時ファイル131個を安全に退避。</li>
+<li>スクリーンショット画像7枚の内容をAIが読み取り、日付・サービス名・画面内容に応じた日本語名に一括リネーム。</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="これまでの学習スキル年表累計">📜 これまでの学習スキル年表（累計）</h2>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 27%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: center;">回</th>
+<th style="text-align: center;">日付</th>
+<th style="text-align: left;">学んだこと・実践内容</th>
+<th style="text-align: left;">実務・NPO運営での意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>0</strong></td>
+<td style="text-align: center;">2026-08-03</td>
+<td style="text-align: left;">AI活用の全体像、比呂美さんの課題整理、執事型AIの概念</td>
+<td style="text-align: left;">AIを「作業代行の執事」として位置づけ、事務負担軽減のロードマップを策定</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>1</strong></td>
+<td style="text-align: center;">2026-08-04</td>
+<td style="text-align: left;">ChatGPTプロジェクト機能、NotebookLM基礎、資料投入</td>
+<td style="text-align: left;">NPO資料（PDF・Web）を読み込ませ、要約・クイズ・音声解説・SNS文面化を体験</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>2</strong></td>
+<td style="text-align: center;">2026-08-16</td>
+<td style="text-align: left;">ファイル探し、Typeless音声入力、AIへの質問順序</td>
+<td style="text-align: left;">手作業で探す・入力する前にAIへ任せるワークフローの構築</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>3</strong></td>
+<td style="text-align: center;">2026-09-02</td>
+<td style="text-align: left;"><strong>ChatGPTデスクトップアプリ導入、WorkによるMacファイル自動整理、スクショ自動リネーム、メモリ指定</strong></td>
+<td style="text-align: left;"><strong>「一軒家（ローカル環境）」の基盤構築。デスクトップのゴミファイル131個退避＆画像7枚の自動仕分け・命名を達成</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="これからの進め方-次回合意事項">🚀 これからの進め方 ＆ 次回合意事項</h2>
+<h3 id="次回セッション予定">次回セッション予定</h3>
+<ul>
+<li><strong>日時</strong>: <strong>2026年9月9日（水）10:00〜11:30</strong></li>
+<li><strong>形式</strong>: オンライン（Zoom または LINE電話 ※開始前に確認）</li>
+<li><strong>テーマ候補</strong>:
+<ol type="1">
+<li>デスクトップ整理の第2段階（ダウンロードフォルダ 3,430項目、書類フォルダ 205項目の安全な仕分け）</li>
+<li>NPO実務フォルダ（「LIUB2026」関連資料など）をChatGPT Workに読み込ませた本格的な業務支援</li>
+<li>日程・予定管理（TimeTree/Googleカレンダー）の困りごと解消</li>
+</ol></li>
+</ul>
+<h3 id="次回までの宿題アクションアイテム">次回までの宿題・アクションアイテム</h3>
+<h4 id="比呂美さん">比呂美さん</h4>
+<ul class="task-list">
+<li><label><input type="checkbox" />ChatGPTデスクトップアプリを開いて、普段の質問を「チャット」で1〜2回試してみる</label></li>
+<li><label><input type="checkbox" />整理されたデスクトップ（<code>デスクトップ整理_20260902</code> フォルダ内のリネームされたスクショ7枚等）を確認してみる</label></li>
+<li><label><input type="checkbox" />長田から届く8月分請求書（メール/LINE）を確認する（振込期日：9月末）</label></li>
+<li><label><input type="checkbox" />次回扱いたいNPO業務資料（LIUB関連のフォルダ等）を1つ決めておく</label></li>
+</ul>
+<h4 id="長田">長田</h4>
+<ul class="task-list">
+<li><label><input type="checkbox" />8月分レッスンフィーの請求書を発行・送付する（マネーフォワード経由メール ＋ LINE送付）</label></li>
+<li><label><input type="checkbox" />ChatGPTの「タスク機能（5個制限）」の仕様・挙動について調査しておく</label></li>
+<li><label><input type="checkbox" />ダウンロードフォルダ（3,430項目）を安全・段階的に整理するWork用プロンプト・手順を準備する</label></li>
+</ul>
+<hr />
+<h2 id="コーチング全体ロードマップ4フェーズ">🗺️ コーチング全体ロードマップ（4フェーズ）</h2>
+<pre class="mermaid"><code>flowchart LR
+    subgraph Phase1[&quot;フェーズ1：入力・環境の基盤構築（現在）&quot;]
+        P1_1[&quot;Typeless / 音声入力&quot;]
+        P1_2[&quot;ChatGPTデスクトップ導入&quot;]
+        P1_3[&quot;回答スタイルの固定（簡潔・箇条書き）&quot;]
+        P1_4[&quot;Macデスクトップの整理&quot;]
+    end
+
+    subgraph Phase2[&quot;フェーズ2：Mac内ファイル・資料の構造化&quot;]
+        P2_1[&quot;ダウンロード3430項目の段階退避&quot;]
+        P2_2[&quot;書類フォルダ205項目の分類&quot;]
+        P2_3[&quot;LIUB2026等NPOプロジェクト化&quot;]
+    end
+
+    subgraph Phase3[&quot;フェーズ3：予定管理・外部ツール連携&quot;]
+        P3_1[&quot;TimeTree / カレンダー整理&quot;]
+        P3_2[&quot;LINE / メール連絡のAI下書き&quot;]
+        P3_3[&quot;Wix更新作業の自動化支援&quot;]
+    end
+
+    subgraph Phase4[&quot;フェーズ4：NPO事務局の完全AI化&quot;]
+        P4_1[&quot;助成金・行政調査フォーム作成&quot;]
+        P4_2[&quot;協賛依頼・報告書自動作成&quot;]
+        P4_3[&quot;自立運用・継続的改善&quot;]
+    end
+
+    Phase1 --&gt; Phase2 --&gt; Phase3 --&gt; Phase4</code></pre>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 29%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">フェーズ</th>
+<th style="text-align: left;">重点テーマ</th>
+<th style="text-align: left;">到達目標</th>
+<th style="text-align: center;">現在の進捗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>フェーズ1</strong></td>
+<td style="text-align: left;"><strong>入力と作業環境の基盤構築</strong></td>
+<td style="text-align: left;">デスクトップアプリ導入、回答トーン設定、デスクトップ初期整理</td>
+<td style="text-align: center;"><strong>概ね完了（今回到達）</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>フェーズ2</strong></td>
+<td style="text-align: left;"><strong>Mac内ファイルと資料の構造化</strong></td>
+<td style="text-align: left;">ダウンロード（3,430件）・書類（205件）の仕分け、NPO過去資料のプロジェクト化</td>
+<td style="text-align: center;">次回着手</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>フェーズ3</strong></td>
+<td style="text-align: left;"><strong>予定管理・外部連携の効率化</strong></td>
+<td style="text-align: left;">TimeTree/カレンダー連携、LINE・メール・Wix更新の定型化</td>
+<td style="text-align: center;">未着手</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>フェーズ4</strong></td>
+<td style="text-align: left;"><strong>NPO事務局業務の自立運用</strong></td>
+<td style="text-align: left;">助成金申請、イベント（LIUB）準備、報告書作成のAI完全伴走</td>
+<td style="text-align: center;">未着手</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="残された課題と懸念">⚠️ 残された課題と懸念</h2>
+<h3 id="今回新たに生じた課題">今回新たに生じた課題</h3>
+<ul>
+<li><strong>ダウンロードフォルダの肥大化（3,430項目）</strong>: 30年間一度も削除・整理していないため、一括処理は危険。日付別・拡張子別に段階的に退避する仕組みが必要。</li>
+<li><strong>書類フォルダの整理（205項目）</strong>: 過去の重要文書と一時ファイルが混在している可能性があり、安全な切り分けが必要。</li>
+<li><strong>ChatGPT「タスク機能」の謎（5個上限等）</strong>: ユーザー側で意図せず設定されたタスクや制限アラートの仕様解明。</li>
+<li><strong>初期設定疲れ・認知負荷</strong>: ブラウザ版からデスクトップ版（一軒家）への移行に伴うアクセス許可や設定作業による心理的疲労。次回は負担を減らし「AIに任せて見ているだけ」の体験を増やす。</li>
+</ul>
+<h3 id="前回からの持ち越し課題">前回からの持ち越し課題</h3>
+<ul>
+<li><strong>次回実施形式の確定（Zoom vs LINE電話）</strong>: 記録上「開始前に確認」とだけあり、どちらにするかは未確定。</li>
+<li><strong>TimeTree・カレンダー連携</strong>: 予定調整の抜け漏れを防ぐ仕組みづくり。</li>
+<li><strong>Wix更新の棚卸し</strong>: Ikumiさん同席回での実施を検討。</li>
+</ul>
+<hr />
+<h2 id="claudian注釈セッション分析と特記事項">📘 Claudian注釈（セッション分析と特記事項）</h2>
+<ol type="1">
+<li><strong>セッション形態と一次記録の特性</strong>
+<ul>
+<li>今回は予定表の未反映等の事情により、Zoomではなく<strong>LINE電話（音声通話）</strong>で実施された。一次資料は長田が通話中に音声入力（自動文字起こし）を用いてリアルタイムにテキスト化したメモである。</li>
+<li>そのため、発言の冒頭部分（開始挨拶や世間話）が欠損しており、会話がいきなり本論から始まっている。また、話者分離はシステムによる機械的分離ではなく、文脈からAIが後付けで長田・比呂美さんを判定している。ただし、主要な技術的やり取りおよび終了時の挨拶・請求確認まで一貫して記録されており、セッション内容の再現性は極めて高い。</li>
+</ul></li>
+<li><strong>「ホテル住まい」から「一軒家」へのパラダイムシフト</strong>
+<ul>
+<li>本セッションの最大の成果は、ブラウザ上の対話（ホテル）からローカルMacと直結したデスクトップアプリ（一軒家）への移行を果たした点にある。</li>
+<li>Apple M5 Pro / 48GBメモリという強力なハードウェア性能を持ちながら、これまではSafari上の制約でその恩恵を活かしきれていなかった。Work機能とコンピュータアクセス権限の付与により、ファイル名の一括解析リネームや不要ファイル退避という「実務代行」の第一歩が踏み出された。</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="印象に残った発言">💬 印象に残った発言</h2>
+<blockquote>
+<p>[!quote] 比呂美さん 「（AIに聞いていいのか迷って）でもそれっていいのかどうかもわかんないけど…」</p>
+<p><strong>長田コーチ</strong> 「いいんです。僕の考え方は、比呂美さんがやってることは全て正しいので。正しいというのが大前提なので、その上で『あ、こうやったらもっと良くなるかな』って進んでいくべきです」</p>
+</blockquote>
+<blockquote>
+<p>[!quote] 比呂美さん 「（M5 Pro・メモリ48GBについて）すごいんですよ、私の場合。だからなんかわかんないけど営業の人の言うまま買ってしまって…そんな腕もないのにね」</p>
+<p><strong>長田コーチ</strong> 「レクサスの2000cc、3500cc、5000ccあった時の5000ccですね。300キロ出ます」</p>
+</blockquote>
+<blockquote>
+<p>[!quote] 長田コーチ 「今まではブラウザの中で相談してたんで、ホテルみたいなもんですね。行けば全部整ってる。でもデスクトップのChatGPTになると、今度は一軒家を買ったみたいなんです。家具を揃えて、電気やガスの申し込みをして、お手伝いさん雇って…家を買った時しかやらない非日常業務なんですね」</p>
+<p><strong>比呂美さん</strong> 「ああ、今ね、ちょっと電源を引いたみたいな感じですもんね。大阪ガスに電話しました、みたいな感じでした。良かったです、ずっとホテル住まいしてたのに気づかなかった」</p>
+</blockquote>
+<blockquote>
+<p>[!quote] 比呂美さん 「いや、今まで私Mac使い始めて30年以上経ってますけど、1回もダウンロードを捨てたことなかった（3,430項目）」</p>
+</blockquote>
+
+</article><div class="footer">© osAKen.ai / NEXTBOOK株式会社</div></main></body></html>
