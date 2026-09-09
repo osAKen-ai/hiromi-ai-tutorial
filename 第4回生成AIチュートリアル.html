@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第4回 生成AIチュートリアル — 比呂美さん</title><meta name="description" content="Mac版Typelessの音声入力と画面操作を練習。見本と材料を渡して写真ダイジェストを試作し、Wix連携と次回の進め方を整理しました。"><style>
+
+:root{--blue:#123a63;--blue2:#1d5f99;--bg:#f3f6fb;--card:#fff;--text:#1f2937;--muted:#64748b;--green:#166534;--greenbg:#e8f5e9;--border:#dbe4ef;--quote:#2f6f9f}*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;background:var(--bg);color:var(--text);line-height:1.85}.header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:white;text-align:center;padding:2.6rem 1rem 2.2rem}.header h1{font-size:clamp(1.5rem,4vw,2.35rem);margin:0 0 .5rem}.header .meta{opacity:.92}.container{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem}.card,.content section,.content>blockquote,.content>p,.content>ul,.content>ol,.content>table,.content>pre{background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.06);padding:1.4rem;margin:0 0 1.15rem}.content h1{display:none}.content h2{margin:2rem 0 1rem;color:var(--blue);border-left:6px solid var(--blue2);padding-left:.7rem}.content h3{margin:1.5rem 0 .7rem;color:#334155}.content p{background:transparent;border:0;box-shadow:none;padding:0;margin:.7rem 0}.content ul,.content ol{padding-left:2.2rem}.content blockquote{border-left:6px solid var(--quote);background:#f8fbff}.content blockquote p:first-child{font-weight:700;color:var(--quote)}mark, .content strong{color:#0f3d63}.infographic-card{text-align:center;padding:1rem}.infographic-card img{max-width:100%;height:auto;border-radius:10px}.audio-callout{background:var(--greenbg);border:1px solid #86efac;border-left:6px solid var(--green);border-radius:12px;padding:1.4rem;margin-bottom:1.2rem}.audio-callout .callout-title{font-weight:700;color:var(--green);font-size:1.1rem}.audio-callout audio{width:100%;margin-top:.8rem}table{width:100%;border-collapse:collapse}th,td{border:1px solid var(--border);padding:.55rem;vertical-align:top}th{background:#eef6ff}pre{overflow:auto;background:#0f172a;color:#e2e8f0}.footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:2rem}a{color:#0f5e9c}.session-card{display:block;text-decoration:none;color:inherit;background:white;border:1px solid var(--border);border-radius:14px;padding:1.4rem;margin:1rem 0;box-shadow:0 1px 4px rgba(15,23,42,.08)}.badge{display:inline-block;background:#e0f2fe;color:#075985;padding:.2rem .6rem;border-radius:999px;font-size:.82rem}.session-card h2{margin:.6rem 0;color:var(--blue)}.nav{margin-bottom:1rem}.nav a{display:inline-block;background:white;border:1px solid var(--border);border-radius:999px;padding:.35rem .8rem;text-decoration:none}.video-callout{background:#eef6ff;border:1px solid #93c5fd;border-left:6px solid var(--blue2);border-radius:12px;padding:1.4rem;margin-bottom:1.2rem}.video-callout .callout-title{font-weight:700;color:var(--blue);font-size:1.1rem}.drive-video-wrap{position:relative;width:100%;padding-top:56.25%;margin-top:1rem;background:#0f172a;border-radius:10px;overflow:hidden}.drive-video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-link{margin:.7rem 0 0}
+
+
+.container{min-width:0}.content{overflow-wrap:anywhere}.content img{max-width:100%;height:auto}
+.table-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 1.15rem;background:white;border-radius:12px;border:1px solid var(--border)}
+.table-scroll table{margin:0;min-width:620px;box-shadow:none;border:0;border-radius:0;padding:0}.table-scroll th,.table-scroll td{min-width:105px}
+.toc h2{margin:0 0 .6rem;color:var(--blue);font-size:1.2rem}.toc ol{margin:0;padding-left:1.6rem}.toc li{margin:.25rem 0}
+.audio-callout audio{display:block;max-width:100%}.infographic-card a{display:block}.infographic-card p{margin:.4rem 0 0;color:var(--muted);font-size:.88rem}
+.content h2{scroll-margin-top:1rem}.content blockquote p:first-child{margin-top:0}
+@media(max-width:600px){.container{padding:1rem .75rem 3rem}.card,.audio-callout{padding:1rem}.header{padding:2rem 1rem}.header .meta{font-size:.9rem}.table-scroll table{font-size:.92rem}.toc{font-size:.94rem}.content ul,.content ol{padding-left:1.5rem}}
+</style></head>
+<body><header class="header"><h1>第4回 生成AIチュートリアル</h1><div class="meta">比呂美さん｜写真ダイジェストの試作と、AIを支える仕事の進め方｜2026年9月9日｜osAKen.ai</div></header>
+<main class="container"><nav class="nav" aria-label="セッション移動"><a href="index.html">← 目次へ戻る</a> <a href="第3回生成AIチュートリアル.html">第3回を見る</a></nav>
+<section class="audio-callout" aria-label="復習音声"><div class="callout-title">🎧 Podcast版で聴く</div><div class="callout-desc">第4回の要点を、NotebookLMが生成した対談音声で振り返ります（16分31秒）。</div><audio controls preload="metadata" src="assets/第4回生成AIチュートリアル_podcast.mp3">音声再生に対応したブラウザでお聴きください。</audio><a href="assets/第4回生成AIチュートリアル_podcast.mp3" download>音声をダウンロード</a></section>
+<section class="card infographic-card" aria-label="今回の図解"><a href="assets/第4回生成AIチュートリアル_infographic.png" target="_blank" rel="noopener"><img src="assets/第4回生成AIチュートリアル_infographic.png" alt="第4回生成AIチュートリアルの学習ポイントをまとめた図解"></a><p>図解をタップすると大きく表示できます。</p></section>
+<nav class="card toc" aria-label="本文の目次"><h2>📖 今回の内容</h2><ol><li><a href="#1-概要">概要</a></li><li><a href="#2-前回からの宿題報告">前回からの宿題報告</a></li><li><a href="#3-本日の議論テーマ別詳細">本日の議論（テーマ別詳細）</a></li><li><a href="#4-本日習得したスキル実践事項">本日習得したスキル・実践事項</a></li><li><a href="#5-累積学習年表第0回第4回">累積学習年表（第0回〜第4回）</a></li><li><a href="#6-これからの進め方--次回合意事項">これからの進め方 ＆ 次回合意事項</a></li><li><a href="#7-コーチング4段階ロードマップ">コーチング4段階ロードマップ</a></li><li><a href="#8-残された課題と懸念">残された課題と懸念</a></li><li><a href="#9-記録について">記録について</a></li><li><a href="#10-印象に残った発言原文からの短い抜粋">印象に残った発言（原文からの短い抜粋）</a></li></ol></nav>
+<article class="content"><h2 id="1-概要">1. 概要</h2>
+<p>本セッションは、NPO法人あっとオーティズムの持続可能な運営体制構築を目指すAIチュートリアルの第4回である。前回（第3回）はLINE電話による音声ナビゲーション形式で実施されたが、今回はZoom環境に戻り、画面共有およびZoom内チャットを活用して行われた。</p>
+<p>今回は比呂美さんと長田の2名で実施。Ikumiさんの次回参加は、比呂美さんと相談して調整する。</p>
+<p>本セッションの最大のハイライトは、比呂美さんが大きな負担として語っていた<strong>世界自閉症啓発デー（Light It Up Blue / LIUB）の「写真ダイジェスト」作成が、ChatGPT Work（チャッピー）への適切な指示とテンプレート共有により、セッション中に17ページの出力が示され、比呂美さんが「六分でできちゃったよ」と手応えを語ったこと</strong>である。この試作により、比呂美さんは「寿命が延びる」「私の時代になった」と大きな希望と手応えを得た。</p>
+<p>また、Mac環境における実務スピードと認知負荷の軽減を目的として、以下の基盤整備とマインドセット変革を実施した。</p>
+<ol type="1">
+<li><strong>Macの操作性向上</strong>: トラックパッドの4本指スワイプによるフルスクリーン画面切替、ショートカットキーによる画面表示の瞬時拡大・縮小（<code>Command + +</code> / <code>Command + -</code>）の定着。</li>
+<li><strong>Mac版Typelessのセットアップ</strong>: ChatGPT Workによる代理Webダウンロードの試行を経て手動インストールと権限設定を完了。Fnキー（地球儀キー）ワンタッチによる音声入力と、フィラー（「えーと」「やっぱり」等）自動除去による思考のテキスト化を体感。</li>
+<li><strong>AIマネジメントへの意識転換</strong>: AIを「指示待ちの道具」としてではなく、「自律的に働く部下」として位置づけ、人間側は目的や作業のルールを決め、環境を整える役割を担うこと、壁にぶつかった際は「どうしてあげたらできるの？」と問いかける姿勢の確立。</li>
+<li><strong>セキュリティと責任の明確化</strong>: ログイン認証や金銭取引（銀行振込等）は人間固有の領域として守り、データ処理・レイアウト作業をAIへ委託する境界線を確認。</li>
+</ol>
+<hr />
+<h2 id="2-前回からの宿題報告">2. 前回からの宿題報告</h2>
+<p>前回（第3回）および過去回からの宿題・持ち越し項目の進捗確認を行った。一次文字起こし内で言及がなかった項目については、未実施と決めつけず「□（言及なし）」として整理している。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr>
+<th style="text-align: left;">対象者</th>
+<th style="text-align: left;">宿題項目</th>
+<th style="text-align: center;">判定</th>
+<th style="text-align: left;">今回の状況・一次文字起こしにおける言及</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>比呂美さん</strong></td>
+<td style="text-align: left;">ChatGPTデスクトップアプリで普段の質問を試す</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: left;">自律的に「協力のお願い」「協賛のお願い」「パートナーのお願い」の書類作成をChatGPTで実施し、Word出力・PDF化まで確認していた。日常の端末操作の相談にも活用。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">デスクトップ整理フォルダ等の確認</td>
+<td style="text-align: center;">△</td>
+<td style="text-align: left;">「デスクトップのこともちょっとやってはみた」「今途中です」と言及あり。実務書類作成を優先していたため進行中。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">長田から届く8月分請求書の確認（9月末振込期日）</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回のセッション内では直接の言及なし。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">次回扱いたいNPO業務資料を1つ決めておく</td>
+<td style="text-align: center;">✓</td>
+<td style="text-align: left;">「LIUB2026」の写真フォルダおよびWix上の写真データベース画面を提示し、写真ダイジェスト実習へ直結させた。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">（第2回持越）TypelessをLINEかメモで1回使ってみる</td>
+<td style="text-align: center;">△</td>
+<td style="text-align: left;">スマートフォンでの利用を確認。LINEかメモという個別条件の達成は未確認。Macには未導入だったため本セッションでセットアップ完了。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">（第2回持越）TimeTreeや予定管理で困った具体例のメモ</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回のセッション内では直接の言及なし。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ikumiさん</strong></td>
+<td style="text-align: left;">（過去回持越）Typelessの試用 / Wix更新箇所の棚卸し</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回不参加。実施状況は確認できていない。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>長田</strong></td>
+<td style="text-align: left;">8月分請求書の発行・送付</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回のセッション内では直接の言及なし。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">ChatGPT「タスク機能（5個制限）」の仕様調査</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">直接のタスク機能への言及はなかったが、ChatGPT Workを用いた直接操作のアプローチを提示した。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">ダウンロードフォルダ（3,430項目）の安全整理準備</td>
+<td style="text-align: center;">□</td>
+<td style="text-align: left;">今回は実務書類作成の確認、Typelessの導入、写真ダイジェストの自動化検証を優先したため次回以降へ継続。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">（第2回持越）Wix更新作業の棚卸し</td>
+<td style="text-align: center;">△</td>
+<td style="text-align: left;">本セッション内でWixの管理画面（写真提出データベース）を直接確認し、次回の本格連携に向けた調査へ移行。</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="3-本日の議論テーマ別詳細">3. 本日の議論（テーマ別詳細）</h2>
+<h3 id="テーマ1今回の参加者">テーマ1：今回の参加者</h3>
+<p>比呂美さんと長田の2名で進行。Ikumiさんは今回不参加で、次回の同席を相談する。</p>
+<hr />
+<h3 id="テーマ2実務書類協力協賛パートナー依頼状の自律的ai作成報告">テーマ2：実務書類（協力・協賛・パートナー依頼状）の自律的AI作成報告</h3>
+<p><strong>【原本タイムコード: 00:05:18〜00:11:36 / 00:16:29〜00:17:20】</strong></p>
+<ul>
+<li><strong>経緯</strong>: 第0回および第3回の宿題として挙がっていた「秋から始まる翌年4月2日に向けた準備業務（各種申請書・依頼状の作成）」について、比呂美さんがセッション外で自ら進めていた成果の確認を行った。</li>
+<li><strong>実践</strong>: 比呂美さんは画面共有を行い、ChatGPTに対して次回業務で必要となる3つの重要書類――「協力のお願い」「協賛のお願い」「パートナーのお願い」――の作成を指示していたことを報告した。
+<ul>
+<li>書類に含まれる数値データの更新、および添付するグラフの変更をChatGPTに指示。</li>
+<li>ChatGPTは指示通りに内容を反映し、Microsoft Word形式（<code>.docx</code>）でファイルを出力。</li>
+<li>画面上では一部表示が崩れていたが、比呂美さんは「PDFにしたらちゃんとなっていた」と報告した。長田は<code>.docx</code>形式であることを確認し、自分で直せると説明した。</li>
+</ul></li>
+<li><strong>結果</strong>: 比呂美さんがコーチの手を離れ、自らのプロンプト指示によって実務文書を作成・更新できたことが確認された。長田は「テキストだけでなく書式やレイアウトも含めてできているか」を確認し、Word形式であれば人間側で微調整も可能であることを評価した。一方で、ChatGPT内の履歴検索（虫眼鏡アイコン）や過去チャットの探し方に一部不慣れな点が見られたため、以降の操作性改善へ繋げることとなった。</li>
+</ul>
+<hr />
+<h3 id="テーマ3mac基本操作の定着拡大縮小4本指スワイプ付箋活用">テーマ3：Mac基本操作の定着（拡大縮小・4本指スワイプ・付箋活用）</h3>
+<p><strong>【原本タイムコード: 00:11:36 〜 00:23:45 / 01:36:35 〜 01:40:50】</strong></p>
+<ul>
+<li><strong>経緯</strong>: ChatGPTの画面やドキュメントを確認する際、画面の文字が小さくて読みづらいことや、複数ウィンドウの切り替えに手間取って思考が中断してしまう課題が浮き彫りとなった。</li>
+<li><strong>実践</strong>: 長田より、思考のスピードを落とさないためのMacの基本操作とショートカットキーの指導が行われた。
+<ol type="1">
+<li><strong>トラックパッドによる画面切り替え</strong>:
+<ul>
+<li>ウィンドウを手動でドラッグして動かすのは非効率であるため、アプリをフルスクリーン化（左上の緑ボタン）し、トラックパッドを「4本指で左右にスワイプ」して瞬時に画面を切り替える操作を実習。</li>
+<li>2本指でスワイプするとブラウザ内のスクロールになってしまう違いを確認し、4本指でのスムーズな画面遷移を体得した。</li>
+</ul></li>
+<li><strong>文字表示の拡大・縮小ショートカット</strong>:
+<ul>
+<li>拡大: <code>Command + +</code>（環境によっては <code>Command + Shift + +</code>）</li>
+<li>縮小: <code>Command + -</code></li>
+<li>セッション内で実際にキーを押下し、画面表示が150%や200%へ即座に拡大・縮小できることを確認。USキーボードと日本語JISキーボードの配列の違い（上段にあるプラス記号にShiftが必要な理由など）も解説された。</li>
+</ul></li>
+<li><strong>思考を止めないための外部記憶（付箋）</strong>:
+<ul>
+<li>「たまにしか使わないショートカットは必ず忘れる」という前提に立ち、忘れそうなキー操作はポストイット（付箋）に手書きして物理モニターの枠に貼っておく運用を推奨。</li>
+</ul></li>
+</ol></li>
+<li><strong>結果</strong>: 比呂美さんは「指先で迷っている間に思考が止まるのを防ぐ」というショートカット習得の真の理由に深く納得し、即座に手元で付箋を準備してメモを貼る実践を行った。</li>
+</ul>
+<hr />
+<h3 id="テーマ4mac版typelessの導入chatgpt-work自動化試行と手動設定">テーマ4：Mac版Typelessの導入（ChatGPT Work自動化試行と手動設定）</h3>
+<p><strong>【原本タイムコード: 00:23:46 〜 00:44:00】</strong></p>
+<ul>
+<li><strong>経緯</strong>: 音声入力ツール「Typeless」をMac上で起動しようとSpotlight検索（<code>Command + Space</code>）を実行したところ、ヒットしなかった。スマートフォンでは利用していたが、Mac側では導入から確認することになった。</li>
+<li><strong>実践</strong>: 長田は、人間が手作業でダウンロードページを探す手間を省くため、ChatGPT Work（チャッピー）に代理で作業をさせるアプローチをとった。
+<ol type="1">
+<li><strong>ChatGPT Workへの指示</strong>:
+<ul>
+<li>ChatGPTのチャット入力欄横のマイクを押し、「タイプレスをインストールしてください。ウェブからダウンロードしてインストールしてほしいです。よろしくお願いします」と音声でプロンプトを入力。</li>
+<li>ChatGPT WorkがWebアクセスを実行し、公式ページからMacのプロセッサ（Apple Silicon）に合致するTypelessのインストーラー（.dmg）を取得。</li>
+<li>ブラウザ操作の許可を確認しながら進めた。</li>
+</ul></li>
+<li><strong>待機中の相談</strong>:
+<ul>
+<li>スマートフォンの回線変更について、AIに相談しても解決せず専門窓口への確認が必要になった経験を共有した。</li>
+</ul></li>
+<li><strong>手動インストールとセキュリティ許可</strong>:
+<ul>
+<li>ChatGPT Work側の処理（拡張属性の除去等）が一部制限されたため、Finderの「ダウンロード」フォルダから直接 <code>Typeless.dmg</code> を開き、Applicationsフォルダへドラッグ＆ドロップして配置。</li>
+<li>Googleアカウントでサインイン（iPhone版と設定を共通化するため）。</li>
+<li>macOSの「システム設定」内のアクセシビリティ権限を付与。また、画面上に表示された「Codex コンピュータユース」の権限も併せてオンに設定した。</li>
+</ul></li>
+</ol></li>
+<li><strong>結果</strong>: Mac版Typelessのセットアップが完了し、キーボード左下のFnキー（地球儀マーク）を1回押すだけで音声入力モードが立ち上がる環境が完成した。</li>
+</ul>
+<hr />
+<h3 id="テーマ5typeless音声入力の実践検証とフィラー除去の体感">テーマ5：Typeless（音声入力）の実践検証とフィラー除去の体感</h3>
+<p><strong>【原本タイムコード: 00:44:00 〜 00:49:15】</strong></p>
+<ul>
+<li><strong>経緯</strong>: 導入したTypelessが、通常の音声入力（文字起こし）とどのように異なり、どれほど実務の思考整理に役立つかを検証した。</li>
+<li><strong>実践</strong>: 比呂美さんが実際にFnキーを押し、「ポコン」という起動音と画面中央の波線表示を確認した後、用意されたテスト文言を口頭で読み上げた。
+<ul>
+<li><strong>テスト1（日程調整の迷い）</strong>:
+<blockquote>
+<p>「あの朝会なんだけど九時にできるあいや、やっぱり九時はちょっと厳しいかも。じゃあ九時半にしよう」</p>
+</blockquote>
+<ul>
+<li>出力結果: 比呂美さんは、最終的な希望時刻である「9時半」が要点として整理されたと確認した。出力全文を原文と一字ずつ照合した記録ではない。</li>
+</ul></li>
+<li><strong>テスト2（数字と漢字の訂正）</strong>:
+<ul>
+<li>数字と人名の訂正を含む練習文を読み上げ、出力を見ながら、話し直した内容がどう整理されるかを確認した。練習文の番号・人名は省略する。</li>
+</ul></li>
+</ul></li>
+<li><strong>結果</strong>: 比呂美さんは「要点だけが抽出される！これはすごい」と驚嘆した。長田からは、タイプレスが「フィラーワード（えー、あのー、やっぱり等）」を自動排除して最も簡潔な日本語に整えるツールであること、文字数上限（無料枠とプロ向けの有料枠）の概要が説明された。</li>
+</ul>
+<hr />
+<h3 id="テーマ6ai創作事例の紹介と執事相棒型aiマインドセット">テーマ6：AI創作事例の紹介と「執事/相棒型AI」マインドセット</h3>
+<p><strong>【原本タイムコード: 00:49:15 〜 01:00:10】</strong></p>
+<ul>
+<li><strong>経緯</strong>: AIを単なる事務処理ツールとしてだけでなく、個人の構想やビジョンを形にする「創造的相棒」として捉えるマインドセットを共有するため、長田の個人的なAI活用事例が紹介された。</li>
+<li><strong>実践</strong>:
+<ul>
+<li>長田が音楽制作の構想をもとに、ChatGPTと約1時間壁打ちしながら楽曲のプロット、英語歌詞、ジャケット画像、YouTube用ティーザー動画を作成したエピソードを披露。</li>
+<li>Zoomチャット経由でYouTubeのリンクを比呂美さんに送信。比呂美さんがZoom画面下部のチャット欄からURLを開き、実際に楽曲と動画を視聴した。</li>
+</ul></li>
+<li><strong>結果</strong>: 比呂美さんは楽曲の完成度の高さに「ええ！めっちゃいいじゃないですか！昨日1時間で作ったんですか？」「売り物なんですね」と感銘を受けた。長田は「妄想やアイデアがある人はAIが助けてくれる」「AIが手足のように動けるよう、TypelessやComputer Useのような道具を少しずつ渡してあげることが大切である」と語り、比呂美さんのAIに対する心理的ハードルを大きく引き下げた。</li>
+</ul>
+<hr />
+<h3 id="テーマ7世界自閉症啓発デーliub写真ダイジェストの試作">テーマ7：世界自閉症啓発デー（LIUB）写真ダイジェストの試作</h3>
+<p><strong>【原本タイムコード: 01:00:14 〜 01:18:05】</strong></p>
+<ul>
+<li><strong>経緯</strong>: 比呂美さんが長年「何週間も、2ヶ月近くかけて1人で作っている」「人任せにできず、目が悪くなるほどの重労働」と述べていた、毎年4月2日の世界自閉症啓発デー（Light It Up Blue / LIUB）の写真ダイジェスト作成業務の自動化をセッション内で試行した。</li>
+<li><strong>実践</strong>:
+<ol type="1">
+<li><strong>素材の準備とパス取得</strong>:
+<ul>
+<li>過去の実績素材として、Finder内の「LIUB2026」関連フォルダ（45項目）を確認。</li>
+<li>Finderの下部ステータスバーを2本指クリック（副ボタンクリック）し、「パス名をコピー」を実行してフォルダの絶対パスを取得。</li>
+</ul></li>
+<li><strong>ChatGPT Workへの投入</strong>:
+<ul>
+<li>ChatGPTの新規チャット（Work環境）を開き、コピーしたフォルダパスを貼り付け。</li>
+<li>過去に作成した完成版ダイジェストのレイアウト画像（1段に概ね10枚の写真が並ぶと説明された、地域別・県別に整理された見本）を1枚添付。</li>
+<li>音声（Typeless）で「このLIUB2026の中の写真を、添付してあるようにまとめて作ってください。お願いします」とプロンプトを実行。</li>
+</ul></li>
+<li><strong>自動処理の実行</strong>:
+<ul>
+<li>ChatGPT Workへ、見本と材料を渡して同様の形式にまとめるよう依頼した。処理の内部内容や全写真の網羅性までは、この文字起こしだけでは確認できない。</li>
+</ul></li>
+</ol></li>
+<li><strong>結果</strong>:
+<ul>
+<li><strong>17ページにまとめた出力を画面で確認し、比呂美さんは「六分でできちゃったよ」と述べた</strong>。これは参加者の画面確認・発言に基づく記録で、今回の議事録作成時にその出力ファイル全ページを検品したものではない。</li>
+<li>長田は01:15:10以降で、今回は「練習」「こんな風にできるよ」という試作であり、実際には手順を整えると説明した。元フォルダに既存の完成資料が含まれていた可能性にも触れており、写真だけから同品質で再生成できるかは次回以降の検証事項。</li>
+<li>比呂美さんは作業負担を軽減できる可能性に手応えを示した。</li>
+<li>長田からは、初回で完璧な100点が出なくても、ここから「写真の多い地域を分割する」「写真の少ない地域をまとめる」「過去年度分をどう扱うか」といった細かな気配り・ルールを人間が指示し、AIに修正させていく対話型プロセスの重要性が示された。</li>
+</ul></li>
+</ul>
+<hr />
+<h3 id="テーマ8wix写真データベースの確認と将来的な自動連携設計">テーマ8：Wix写真データベースの確認と将来的な自動連携設計</h3>
+<p><strong>【原本タイムコード: 01:18:10 〜 01:33:30】</strong></p>
+<ul>
+<li><strong>経緯</strong>: 写真ダイジェストの元データは、全国のパートナーからWix上のWebフォームを通じて送られてくる。現状は比呂美さんがWixから手動で1枚ずつダウンロードし、Finderのフォルダに手作業で分類・保存しているため、この上流工程の自動化可能性を検証した。</li>
+<li><strong>実践</strong>:
+<ol type="1">
+<li><strong>Wix管理画面へのログインとセキュリティ境界線の確認</strong>:
+<ul>
+<li>比呂美さんがブラウザでWixの管理画面にログイン。</li>
+<li>長田よりセキュリティの原則としてログイン認証や金銭に関わる判断を本人が担い、資料処理をAIに任せるという、このセッションでの役割分担が説明された。認証や金銭に関わる操作を本人が確認する方針を話し合った。</li>
+</ul></li>
+<li><strong>Wix内データベースの確認</strong>:
+<ul>
+<li>Wix内のパートナー申請・写真提出データベースを表示。申請者名、写真タイトル、画像ファイル、掲載許可フラグ等が一覧管理されていることを確認。</li>
+</ul></li>
+<li><strong>将来的な自動化パイプラインの設計（中級コース展望）</strong>:
+<ul>
+<li>長田より、将来的にWixデータベースとChatGPTを直接連携させ、全画像をローカルに落とすことなく、AIがデータベース上から「掲載許可があり、パートナー登録されているもの」を直接判別して抽出・ダウンロードし、ダイジェストまで一貫生成するワークフローの構想が提示された。</li>
+</ul></li>
+<li><strong>AIマネジメント論の提示</strong>:
+<ul>
+<li>細かな操作を一つずつ命じるだけでなく、役割や目的を伝え、AIが仕事を進めるための材料・環境を整える考え方を説明した。</li>
+<li>AIが処理に詰まった際、人間側が「どうしてあげたらできるの？」と問いかけ、必要な権限や環境を整えてあげる「支援者」としての姿勢が重要であると説いた。</li>
+</ul></li>
+</ol></li>
+<li><strong>結果</strong>: 比呂美さんは、できない時には「どうしてあげたらできるの？」と聞く考え方を確認し、自身の経験にも通じると応じた（01:31:29〜01:31:52）。</li>
+</ul>
+<hr />
+<h3 id="テーマ9ラップアップとai支援者型マネジメントの確立">テーマ9：ラップアップと「AI支援者型マネジメント」の確立</h3>
+<p><strong>【原本タイムコード: 01:33:34 〜 01:42:01】</strong></p>
+<ul>
+<li><strong>経緯</strong>: 本日の多岐にわたる実践内容を総括し、比呂美さんの手応えと次回に向けた方針を確認した。</li>
+<li><strong>実践と比呂美さんの総括</strong>:
+<ul>
+<li>比呂美さんより、本日の最大の収穫として「長年苦しんできた写真ダイジェストがAIで本当にできるという希望が持てたこと」、そして「Mac上でTypelessが使えるようになり、思考のスピードで入力できるようになったこと」が挙げられた。</li>
+<li>比呂美さんの発言:
+<blockquote>
+<p>「ああ、私の時代になったな」 ※01:35:53〜01:36:03の発言から一部抜粋。</p>
+</blockquote></li>
+</ul></li>
+<li><strong>結果</strong>: 長田より、ショートカットキー（<code>Command + +</code> / <code>Command + -</code>）や4本指スワイプの操作を改めて復習し、「指の操作で迷って思考を止めないこと」の価値を再確認した。次回日程は、お姉様（Ikumiさん）と相談して決めることとし、セッションを終了した。</li>
+</ul>
+<hr />
+<h2 id="4-本日習得したスキル実践事項">4. 本日習得したスキル・実践事項</h2>
+<ol type="1">
+<li><strong>自律的なNPO業務文書作成</strong>
+<ul>
+<li>ChatGPTを活用し、「協力のお願い」「協賛のお願い」「パートナーのお願い」の各依頼文を最新の数値・グラフに更新し、Word（<code>.docx</code>）およびPDFで出力するスキル。</li>
+</ul></li>
+<li><strong>Mac環境の効率的操作（認知負荷の低減）</strong>
+<ul>
+<li>トラックパッドの「4本指スワイプ」によるフルスクリーンアプリ間の瞬時移動。</li>
+<li><code>Command + +</code> / <code>Command + -</code> による画面表示倍率の即時変更。</li>
+<li>忘却を防ぎ思考を止めないための物理付箋（ポストイット）活用法。</li>
+</ul></li>
+<li><strong>ChatGPT Work（Computer Use）による代理操作</strong>
+<ul>
+<li>Finderのステータスバーからの「パス名コピー」によるローカルフォルダの確実な指定。</li>
+<li>Webブラウザを介した外部ツールの自動ダウンロード指示と、システム環境設定（アクセシビリティ、Codex コンピュータユース）の権限付与。</li>
+</ul></li>
+<li><strong>Mac版Typelessのセットアップと音声思考入力</strong>
+<ul>
+<li>Fnキー（地球儀キー）ワンタッチによる音声入力起動。</li>
+<li>日常会話特有のフィラーワード（えー、あの、やっぱり等）を自動排除し、要点のみを簡潔なテキストに変換する機能の体感。</li>
+</ul></li>
+<li><strong>画像ダイジェストの自動編集プロトタイピング</strong>
+<ul>
+<li>過去の完成版を見本として材料フォルダと一緒に渡し、写真ダイジェストの試作を依頼する方法。17ページという画面上の説明と「六分」の体感報告があり、写真だけでの再現性・全ページの品質は今後検証する。</li>
+</ul></li>
+<li><strong>支援者型AIマネジメントの心得</strong>
+<ul>
+<li>AIを「指示待ちの道具」ではなく「自律的な部下」として扱い、人間は環境整備に徹する姿勢。</li>
+<li>エラーや停止に直面した際、「どうしてあげたらできるの？」とAIに問いかけて解決策を引き出す対話技術。</li>
+</ul></li>
+<li><strong>セキュリティ境界線の認識</strong>
+<ul>
+<li>このセッションでは、認証や金銭に関わる操作は本人が確認し、資料処理をAIへ依頼する役割分担を説明した。</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="5-累積学習年表第0回第4回">5. 累積学習年表（第0回〜第4回）</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr>
+<th style="text-align: center;">回</th>
+<th style="text-align: center;">日付</th>
+<th style="text-align: left;">学んだこと・実践内容</th>
+<th style="text-align: left;">実務・NPO運営での意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>0</strong></td>
+<td style="text-align: center;">2026-08-03</td>
+<td style="text-align: left;">AI活用の全体像、比呂美さんの課題整理、執事型AIの概念</td>
+<td style="text-align: left;">流行を追うのではなく「少人数NPOの活動を持続可能にする」方針を確立。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>1</strong></td>
+<td style="text-align: center;">2026-08-04</td>
+<td style="text-align: left;">ChatGPTプロジェクト機能、NotebookLM基礎、資料投入</td>
+<td style="text-align: left;">NPO資料（PDF・Web）から要約・クイズ・音声・SNS文面を生成する体験。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>2</strong></td>
+<td style="text-align: center;">2026-08-16</td>
+<td style="text-align: left;">ファイル探し、Typeless（スマホ版）導入、AIへの質問順序</td>
+<td style="text-align: left;">手作業で探す・入力する前に「まずAIに聞く」ワークフローへの転換。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>3</strong></td>
+<td style="text-align: center;">2026-09-02</td>
+<td style="text-align: left;">ChatGPTデスクトップアプリ導入、WorkによるMacファイル整理、スクショ自動リネーム、メモリ指定</td>
+<td style="text-align: left;">ローカル環境（一軒家）の基盤構築。散乱ファイル131個退避＆画像7枚の自動仕分け・命名を達成。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;"><strong>2026-09-09</strong></td>
+<td style="text-align: left;"><strong>Mac版Typelessセットアップ（フィラー除去）、写真ダイジェスト試作（17ページの出力・「六分」の体感報告）、Wixデータベース確認、支援者型AIマネジメント確立</strong></td>
+<td style="text-align: left;"><strong>負担の大きい写真ダイジェスト作成をAIに任せる試作。「私の時代になった」という手応えと、Mac操作・音声入力を実務で使うための基盤整備。</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="6-これからの進め方--次回合意事項">6. これからの進め方 ＆ 次回合意事項</h2>
+<h3 id="次回セッション予定">次回セッション予定</h3>
+<ul>
+<li><strong>日時</strong>: <strong>未確定（Ikumiさんと相談の上で決定）</strong>
+<ul>
+<li>比呂美さんがIkumiさんと相談し、日程を調整する。</li>
+</ul></li>
+<li><strong>形式</strong>: オンライン（Zoom / 長田のパーソナルミーティングルーム）</li>
+<li><strong>主要テーマ（予定）</strong>:
+<ol type="1">
+<li>Wix写真データベースとChatGPTの連携・抽出プロセスの具体化</li>
+<li>写真ダイジェスト自動生成のルール詳細化（地域別並び順、複数ページ県、過去年度掲載分の扱い）</li>
+<li>Ikumiさん同席のもとでのWix更新作業の棚卸し</li>
+</ol></li>
+</ul>
+<h3 id="担当別宿題アクションアイテム">担当別宿題・アクションアイテム</h3>
+<h4 id="比呂美さん側">比呂美さん側</h4>
+<ul>
+<li><strong>セッションで確認した取り組み</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />忘れそうなショートカットキーや操作（FnキーでのTypeless、4本指スワイプ、<code>Command + +</code> / <code>Command + -</code>）をポストイットに書き、モニターに貼る。</label></li>
+<li><label><input type="checkbox" />お姉様（Ikumiさん）の状況を確認し、次回セッションの日程を相談・調整する。</label></li>
+</ul></li>
+<li><strong>編集上の復習提案（自主学習）</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />Mac版Typelessを使って、普段のメールやメモ作成で1〜2回音声入力を試してみる。</label></li>
+<li><label><input type="checkbox" />セッション内でChatGPTが出力した「17ページの写真ダイジェスト」の内容を見返し、修正したい箇所（地域ごとのページ分け、掲載順、抜け漏れなど）の要望をメモしておく。</label></li>
+</ul></li>
+</ul>
+<h4 id="長田側">長田側</h4>
+<ul>
+<li><strong>合意済みアクション</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />本セッションの議事録・詳細セッション録を作成し、比呂美さんへ送付する。</label></li>
+<li><label><input type="checkbox" />Ikumiさんの同席を前提として、WixのデータベースからChatGPTがどのように入って写真を操作・取得できるか、技術的アプローチを調査・準備しておく。</label></li>
+</ul></li>
+<li><strong>編集上の復習提案（持ち越し確認）</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />8月分請求書の送付状況を確認する。</label></li>
+<li><label><input type="checkbox" />Wix連携に必要な認証・権限と本人確認の範囲を整理する。</label></li>
+</ul></li>
+</ul>
+<h4 id="ikumiさん側次回同席時のテーマ">Ikumiさん側（次回同席時のテーマ）</h4>
+<ul class="task-list">
+<li><label><input type="checkbox" />（状況が落ち着き次第）Wixで「毎回手動で更新している場所」を3つ書き出しておく。</label></li>
+</ul>
+<hr />
+<h2 id="7-コーチング4段階ロードマップ">7. コーチング4段階ロードマップ</h2>
+<p>比呂美さんとNPO法人あっとオーティズムの自立的AI運用に向けた進捗段階は以下の通りである。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr>
+<th style="text-align: center;">段階</th>
+<th style="text-align: left;">ステージ目標</th>
+<th style="text-align: left;">対象業務・技術要素</th>
+<th style="text-align: center;">進捗状況・判定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>ステップ1</strong><br>環境構築と基本操作</td>
+<td style="text-align: left;">AIと対話できる身体性の獲得、認知負荷の徹底排除</td>
+<td style="text-align: left;">・ChatGPTデスクトップ版、Work環境導入<br>・Typelessによる音声入力（Mac/スマホ）<br>・Macの操作性向上（4本指スワイプ、拡大縮小）</td>
+<td style="text-align: center;"><strong>達成</strong><br>（第4回でMac版Typelessと画面操作が定着）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>ステップ2</strong><br>単一業務のAI代行<br>（★現在地）</td>
+<td style="text-align: left;">時間を浪費していた個別事務作業をAIに委託する</td>
+<td style="text-align: left;">・協力/協賛/パートナー依頼状の自動更新<br>・大量写真からのダイジェスト自動生成<br>・スクリーンショットや一時ファイルの自動整理</td>
+<td style="text-align: center;"><strong>実践・検証中</strong><br>（書類作成完了、写真ダイジェストは試作・全体検品は未完了）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>ステップ3</strong><br>ツール連携とパイプライン化</td>
+<td style="text-align: left;">複数ツールを横断し、データ取得から出力までを自動化</td>
+<td style="text-align: left;">・Wixデータベースからの写真・申請データの自動抽出<br>・TimeTree / Googleカレンダーの日程連携<br>・パスワード管理ツールの安全な運用</td>
+<td style="text-align: center;"><strong>次回以降着手</strong><br>（長田がWix連携手法を調査準備中）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>ステップ4</strong><br>自立組織運用</td>
+<td style="text-align: left;">少人数でも持続可能な自律的NPO運営体制の確立</td>
+<td style="text-align: left;">・比呂美さんとIkumiさんの共同作業AI支援<br>・年間スケジュールに応じた自律的タスク遂行<br>・他スタッフやボランティアへの展開</td>
+<td style="text-align: center;"><strong>最終目標</strong><br>（年間業務の継続的な省力化）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="8-残された課題と懸念">8. 残された課題と懸念</h2>
+<h3 id="今回新たに生じた課題">今回新たに生じた課題</h3>
+<ul>
+<li><p><strong>写真ダイジェストの編集ルールの詳細化</strong>: 初回の試作では17ページの出力が示されたものの、実運用には「写真の多い地域の分割基準」「少数枚数県の統合ルール」「過去年度分の扱い」「パートナー登録・掲載許可の確認」など、比呂美さんが頭の中で行っていた暗黙知をプロンプト（指示書）として明文化する必要がある。</p></li>
+<li><p><strong>WixとChatGPTのデータ連携検証</strong>: Wix上のデータベースからChatGPTが直接写真を抽出する際、APIやアクセス権限、ブラウザ自動操作の安定性など、技術的な検証が必要（長田が持ち帰り調査）。</p></li>
+<li><p><strong>認証まわりの運用整理</strong>: Wix連携を進める前に、本人が確認する操作とAIが処理する作業の範囲を整理する。</p></li>
+<li><p><strong>外部通信・端末トラブルの自力解決の限界</strong>: Android端末の回線変更のように、キャリアやOSの複雑な契約制約が絡む問題はAI単独での解決が難しく、適切な専門窓口への切り分け判断が求められる。</p></li>
+</ul>
+<h3 id="前回からの持ち越し課題">前回からの持ち越し課題</h3>
+<ul>
+<li><strong>Ikumiさんの合流時期の調整</strong>: 次回参加の可否を含めた日程調整が必要。</li>
+<li><strong>ダウンロードフォルダ（3,430項目）の安全な整理</strong>: 一時ファイルの肥大化解消は、実務優先のため次回以降へ持ち越し。</li>
+<li><strong>予定管理（TimeTree / カレンダー連携）の仕組み化</strong>: 日常的なスケジュール漏れを防ぐための連携設計。</li>
+</ul>
+<hr />
+<h2 id="9-記録について">9. 記録について</h2>
+<p>Zoomの文字起こしをもとにまとめました。冒頭の約2分間は記録がありません。写真ダイジェストはセッション中の試作で、完成版の確認はこれからです。次回日時はIkumiさんと相談して決める予定です。</p>
+<hr />
+<h2 id="10-印象に残った発言原文からの短い抜粋">10. 印象に残った発言（原文からの短い抜粋）</h2>
+<blockquote>
+<p><strong>比呂美さん（01:16:35）</strong></p>
+</blockquote>
+<blockquote>
+<p>「六分でできちゃったよ。」</p>
+</blockquote>
+<blockquote>
+<p><strong>長田（01:15:35〜01:15:37）</strong></p>
+</blockquote>
+<blockquote>
+<p>「型になるものを渡して。それに対して材料を渡して同じようにやってね。」</p>
+</blockquote>
+<blockquote>
+<p><strong>比呂美さん（01:35:53〜01:36:03の一部）</strong></p>
+</blockquote>
+<blockquote>
+<p>「ああ、私の時代になったな」</p>
+</blockquote>
+<p>※読点・句点のみ読みやすく補った。長い発言の省略部分は引用範囲に含めていない。</p>
+</article><div class="footer">© osAKen.ai / NEXTBOOK株式会社</div></main></body></html>
