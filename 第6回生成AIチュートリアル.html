@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第6回 生成AIチュートリアル — 比呂美さん</title><meta name="description" content="2026年11月29日。2027年版新ホームページのステージング画面を比較しながらライブ改修を実施。青背景×スッキリ版のUI方針と12月4日公開への工程を合意しました。"><style>
+
+:root{--blue:#123a63;--blue2:#1d5f99;--bg:#f3f6fb;--card:#fff;--text:#1f2937;--muted:#64748b;--green:#166534;--greenbg:#e8f5e9;--border:#dbe4ef;--quote:#2f6f9f}*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;background:var(--bg);color:var(--text);line-height:1.85}.header{background:linear-gradient(135deg,var(--blue),var(--blue2));color:white;text-align:center;padding:2.6rem 1rem 2.2rem}.header h1{font-size:clamp(1.5rem,4vw,2.35rem);margin:0 0 .5rem}.header .meta{opacity:.92}.container{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem}.card,.content section,.content>blockquote,.content>p,.content>ul,.content>ol,.content>table,.content>pre{background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.06);padding:1.4rem;margin:0 0 1.15rem}.content h1{display:none}.content h2{margin:2rem 0 1rem;color:var(--blue);border-left:6px solid var(--blue2);padding-left:.7rem}.content h3{margin:1.5rem 0 .7rem;color:#334155}.content p{background:transparent;border:0;box-shadow:none;padding:0;margin:.7rem 0}.content ul,.content ol{padding-left:2.2rem}.content blockquote{border-left:6px solid var(--quote);background:#f8fbff}.content blockquote p:first-child{font-weight:700;color:var(--quote)}mark, .content strong{color:#0f3d63}.infographic-card{text-align:center;padding:1rem}.infographic-card img{max-width:100%;height:auto;border-radius:10px}.audio-callout{background:var(--greenbg);border:1px solid #86efac;border-left:6px solid var(--green);border-radius:12px;padding:1.4rem;margin-bottom:1.2rem}.audio-callout .callout-title{font-weight:700;color:var(--green);font-size:1.1rem}.audio-callout audio{width:100%;margin-top:.8rem}table{width:100%;border-collapse:collapse}th,td{border:1px solid var(--border);padding:.55rem;vertical-align:top}th{background:#eef6ff}pre{overflow:auto;background:#0f172a;color:#e2e8f0}.footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:2rem}a{color:#0f5e9c}.session-card{display:block;text-decoration:none;color:inherit;background:white;border:1px solid var(--border);border-radius:14px;padding:1.4rem;margin:1rem 0;box-shadow:0 1px 4px rgba(15,23,42,.08)}.badge{display:inline-block;background:#e0f2fe;color:#075985;padding:.2rem .6rem;border-radius:999px;font-size:.82rem}.session-card h2{margin:.6rem 0;color:var(--blue)}.nav{margin-bottom:1rem}.nav a{display:inline-block;background:white;border:1px solid var(--border);border-radius:999px;padding:.35rem .8rem;text-decoration:none}.video-callout{background:#eef6ff;border:1px solid #93c5fd;border-left:6px solid var(--blue2);border-radius:12px;padding:1.4rem;margin-bottom:1.2rem}.video-callout .callout-title{font-weight:700;color:var(--blue);font-size:1.1rem}.drive-video-wrap{position:relative;width:100%;padding-top:56.25%;margin-top:1rem;background:#0f172a;border-radius:10px;overflow:hidden}.drive-video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-link{margin:.7rem 0 0}
+
+
+.container{min-width:0}.content{overflow-wrap:anywhere}.content img{max-width:100%;height:auto}
+.table-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 1.15rem;background:white;border-radius:12px;border:1px solid var(--border)}
+.table-scroll table{margin:0;min-width:620px;box-shadow:none;border:0;border-radius:0;padding:0}.table-scroll th,.table-scroll td{min-width:105px}
+.toc h2{margin:0 0 .6rem;color:var(--blue);font-size:1.2rem}.toc ol{margin:0;padding-left:1.6rem}.toc li{margin:.25rem 0}
+.audio-callout audio{display:block;max-width:100%}.infographic-card a{display:block}.infographic-card p{margin:.4rem 0 0;color:var(--muted);font-size:.88rem}
+.content h2{scroll-margin-top:1rem}.content blockquote p:first-child{margin-top:0}
+@media(max-width:600px){.container{padding:1rem .75rem 3rem}.card,.audio-callout{padding:1rem}.header{padding:2rem 1rem}.header .meta{font-size:.9rem}.table-scroll table{font-size:.92rem}.toc{font-size:.94rem}.content ul,.content ol{padding-left:1.5rem}}
+</style></head>
+<body><header class="header"><h1>第6回 生成AIチュートリアル</h1><div class="meta">比呂美さん｜会話しながら画面が変わるライブ改修と、12月4日公開への合意｜2026年11月29日｜osAKen.ai</div></header>
+<main class="container"><nav class="nav" aria-label="セッション移動"><a href="index.html">← 目次へ戻る</a> <a href="第4回生成AIチュートリアル.html">第4回を見る</a></nav>
+<section class="audio-callout" id="podcast" aria-label="復習音声"><div class="callout-title">🎧 Podcast版で聴く</div><div class="callout-desc">第6回の要点を、NotebookLMが生成した対談音声で振り返ります（10分52秒）。</div><audio controls preload="metadata" src="assets/第6回生成AIチュートリアル_podcast.mp3">音声再生に対応したブラウザでお聴きください。</audio><a href="assets/第6回生成AIチュートリアル_podcast.mp3" download>音声をダウンロード</a></section>
+<section class="card infographic-card" aria-label="今回の図解"><a href="assets/第6回生成AIチュートリアル_infographic.png" target="_blank" rel="noopener"><img src="assets/第6回生成AIチュートリアル_infographic.png" alt="第6回生成AIチュートリアルの学習ポイントをまとめた図解"></a><p>図解をタップすると大きく表示できます。</p></section>
+<nav class="card toc" aria-label="本文の目次"><h2>📖 今回の内容</h2><ol><li><a href="#1-概要">概要</a></li><li><a href="#2-前回からの宿題報告">前回からの宿題報告</a></li><li><a href="#3-本日の議論テーマ別詳細">本日の議論（テーマ別詳細）</a></li><li><a href="#4-本日習得したスキル実践事項">本日習得したスキル・実践事項</a></li><li><a href="#5-累積学習年表第0回第6回">累積学習年表（第0回〜第6回）</a></li><li><a href="#6-これからの進め方次回合意事項">これからの進め方＆次回合意事項</a></li><li><a href="#7-コーチング4段階ロードマップ">コーチング4段階ロードマップ</a></li><li><a href="#8-残された課題と懸念">残された課題と懸念</a></li><li><a href="#9-記録について">記録について</a></li><li><a href="#10-印象に残った発言">印象に残った発言</a></li></ol></nav>
+<article class="content"><h2 id="1-概要">1. 概要</h2>
+<h3 id="本セッションの位置づけ">本セッションの位置づけ</h3>
+<p>本セッションは、第5回セッション（2026年11月16日）および11月19日の実務打ち合わせを経て実施された、第6回目の生成AIチュートリアルである。11月25日の団体総会が無事に終了したことを受け、12月上旬の公開を目指す2027年版新ホームページ（ステージング試作環境：<code>happy-autism-2027.pages.dev</code>）について、現行Wixサイトと比較しながら実機検証・ライブ修正・運用フローの合意を行う場として設けられた。</p>
+<p>実施はGoogle Meetで行われ、記録タイトルは <code>15:27 JST</code> 開始、文字起こしログ上の見出しは <code>00:00:36</code> から <code>01:52:42</code>（<code>01:54:11</code> 以降終了）まで収録されている（実時計での終了時刻は未確認）。参加者は佐伯 比呂美さん、お姉様のIkumiさん（<code>00:22:34</code> 付近に合流）、長田の3名である。</p>
+<h3 id="本セッションで最も意味のあった成果">本セッションで最も意味のあった成果</h3>
+<p>最大の成果は、<strong>「Webの編集画面を自分たちで触り続ける作業員」から「希望や気づきを伝えて仕上がりを確かめる管理者」への進め方を、リアルタイムの画面改修を通じて体感・共有したこと</strong>である。</p>
+<p>通話中に比呂美さん・Ikumiさんから挙げられた「全国各地の様子・首長リレーの写真枚数不足」「セルフィーサインのボタン整理」「キャッチコピーの書体と中央寄せ」「丸囲みアイコンや動画2本の欠落」「文字サイズ・フォントの硬さ」「チャリティグッズ一覧の使いやすさ」などの指摘に対し、長田が裏側で即座に修正・反映した。ブラウザを再読み込みするたびに画面が変わる様子を確認し、二人は移行後の運用イメージを具体的に掴んだ。</p>
+<p>あわせて、本番ドメイン（<code>happy-autism.com</code>）の公開目標を <strong>2026年12月4日（金・大安）</strong> とし、<strong>12月2日（水）午後の二人での事前確認</strong>・<strong>12月3日（木）12:00〜15:00の3名最終準備会</strong>という工程で合意した。</p>
+<hr />
+<h2 id="2-前回からの宿題報告">2. 前回からの宿題報告</h2>
+<p>第5回セッション（2026-11-16）および11月19日の実務整理で確認された事項について、今回の一次文字起こしを根拠に進捗を整理する。会話内で触れられなかった事項は未実施と断定せず「□（今回言及なし）」とする。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr>
+<th style="text-align: left;">対象者</th>
+<th style="text-align: left;">宿題・アクション項目</th>
+<th style="text-align: center;">判定</th>
+<th style="text-align: left;">今回の状況・一次文字起こしにおける根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>比呂美さん</strong></td>
+<td style="text-align: left;"><strong>お名前.com のログイン情報存在確認</strong></td>
+<td style="text-align: center;"><strong>✓</strong></td>
+<td style="text-align: left;"><code>00:06:12</code>〜<code>00:07:53</code> でメモを検索し、<code>お名前.com 新パスワード</code>（2025年10月24日付）および ID・ユーザー名・パスワードが手元にあることを確認した（設定変更は未実施）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">11/25 総会の進行・書類押印</td>
+<td style="text-align: center;"><strong>✓</strong></td>
+<td style="text-align: left;"><code>00:10:19</code>〜<code>00:11:27</code> で前日までに監事の押印が揃い、ボランティアの進行台本に沿って総会が無事終了したことが報告された。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">パートナー登録案内・差し替え素材送付</td>
+<td style="text-align: center;"><strong>△</strong></td>
+<td style="text-align: left;">一部パートナーからの先行入力がある旨の言及はあったが（<code>00:08:56</code>）、一斉配信の完了詳細はこの会議では確認されていない。またセッション終盤（<code>01:48:44</code>）で受け取り済みメールを探し当て、夜以降に長田へ送信する約束となった。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">（11/19確認課題）さくらインターネット契約・メール利用状況</td>
+<td style="text-align: center;"><strong>□</strong></td>
+<td style="text-align: left;">本セッション内の文字起こしでは直接言及されていない。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">（編集上提案）ローカル「2026写真」フォルダの確認と管理ルール</td>
+<td style="text-align: center;"><strong>△</strong></td>
+<td style="text-align: left;">ローカルフォルダそのものへの言及はなかったが、Webサイト掲載写真の過不足点検および投稿後管理（首長分類・4月2日指定公開等）の要望が明確になった（<code>00:40:23</code>）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">訪問支援事業（<code>@Pro</code>）の個人情報保護設計</td>
+<td style="text-align: center;"><strong>□</strong></td>
+<td style="text-align: left;">年内課題として別途継続。今回は事業所請求事務がある旨の言及（<code>01:50:30</code>）と、<code>@Pro</code> ページ見た目確認（<code>01:51:20</code>）のみ実施。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ikumiさん</strong></td>
+<td style="text-align: left;"><strong>新サイト試作版の事前チェック・相違点メモ</strong></td>
+<td style="text-align: center;"><strong>✓</strong></td>
+<td style="text-align: left;">当日午前中にステージング版を確認した上で参加（<code>00:25:05</code>）。飾り文字・丸アイコン・動画欠落・Futura/ゴラージ書体・グッズ比較など具体的な改善点を次々共有した。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>比呂美さん・Ikumiさん</strong></td>
+<td style="text-align: left;"><strong>チャリティグッズ実在庫の確認</strong></td>
+<td style="text-align: center;"><strong>✓</strong></td>
+<td style="text-align: left;">セッション中に実在庫確認の結果として、「ハロくまクッションはもうない」「パズルピースピンバッジ（通常版）は基本終了・手元に約20個弱の希少在庫」「ありがとう印字版は在庫あり」と共有された（<code>01:10:28</code>、<code>01:30:41</code>〜<code>01:33:38</code>）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>長田</strong></td>
+<td style="text-align: left;">Wix構造調査・新サイト試作（そのまま版／すっきり版）</td>
+<td style="text-align: center;"><strong>✓</strong></td>
+<td style="text-align: left;">11/17〜19の試作土台をもとに、本セッションでは指摘箇所をリアルタイムで改修するライブ開発環境として運用した。</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">パートナー登録済みリスト抽出支援・案内準備</td>
+<td style="text-align: center;"><strong>□</strong></td>
+<td style="text-align: left;">11/19作業後の詳細確認は今回の文字起こしでは言及なし。</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="3-本日の議論テーマ別詳細">3. 本日の議論（テーマ別詳細）</h2>
+<p>一次文字起こしのタイムコードに沿って「経緯 → 実践 → 結果」で整理する。</p>
+<h3 id="テーマ1お名前com-情報確認総会報告公開日の相談000036001127">テーマ1：お名前.com 情報確認・総会報告・公開日の相談（00:00:36〜00:11:27）</h3>
+<ul>
+<li><strong>経緯</strong>: Google Meetの季節背景（薪ストーブ・雪）やZoom無料版40分制限と有料プラン負担の話に続き、Ikumiさん合流前に長田から「サイト切り替えにお名前.comのID・パスワード確認が必要になる」とリマインドがあった（<code>00:05:23</code>）。</li>
+<li><strong>実践</strong>: 比呂美さんが手元の記録を探し、「お名前.com 新パスワード 2025年10月24日」のメモおよびID・ユーザー名・パスワードの存在を確認した（<code>00:07:53</code>）。あわせて、まずコピー（ステージング版）の誤り・修正点を直してから切り替える手順を確認し、比呂美さんから <strong>「12月4日が大安」</strong> という公開日の目安が出された（<code>00:08:56</code>）。また11月25日の総会が無事終了したことも報告された（<code>00:10:19</code>）。</li>
+<li><strong>結果</strong>: お名前.comの認証情報が存在することを確認できたため、設定作業自体は事前に決めれば切替日時に合わせられる見通しが立った。</li>
+</ul>
+<h3 id="テーマ2ステージング版の点検開始セルフィーサイン整理メール連絡運用001127002234">テーマ2：ステージング版の点検開始・セルフィーサイン整理・メール連絡運用（00:11:27〜00:22:34）</h3>
+<ul>
+<li><strong>経緯</strong>: ステージング版トップページを2名で開き、PCでウィンドウ幅を最小にしてスマホ表示を確かめる操作を共有しながら、掲載内容の点検に入った（<code>00:13:03</code>）。</li>
+<li><strong>実践</strong>: 比呂美さんより、①「全国各地の様子」や「首長リレー」の写真が途中までしか入っていないこと（<code>00:14:39</code>）、②ダウンロード欄の「セルフィーサイン」ボタンが2つ並んでいるので<strong>左側のハロクマ版1つにしたい</strong>こと（<code>00:18:01</code>）、③チラシ・ポスター・協賛企業ロゴ等は1月頃に差し替えが発生することが挙げられた。依頼方法については、長田より「LINEは文字中心で画像・ロゴなどの添付ファイルを直接読み取りにくいため、添付資料を伴う変更依頼はメールにまとめ、Googleドライブへ直接入れて命名ルールで悩む負担も避ける」提案がなされた（<code>00:21:12</code>〜<code>00:22:34</code>）。</li>
+<li><strong>結果</strong>: セルフィーサインは左側1本へ整理する方針、資料添付を伴う修正依頼はメールで送る運用が合意された。</li>
+</ul>
+<h3 id="テーマ3ikumiさん合流デザイン差異の洗い出しとリアルタイムライブ改修002234010847">テーマ3：Ikumiさん合流・デザイン差異の洗い出しとリアルタイムライブ改修（00:22:34〜01:08:47）</h3>
+<ul>
+<li><strong>経緯</strong>: <code>00:22:34</code> にIkumiさんが参加（Firefoxでの権限不調からChromeに切り替えて参加）。午前中に確認したメモをもとに、現行Wix版との差異を一つずつ突き合わせた。</li>
+<li><strong>実践</strong>: 3名で以下の修正ポイントを特定し、長田が通話の裏側で順次AI/コード反映→参加者がブラウザ再読み込みで確認する流れを複数回繰り返した：
+<ol type="1">
+<li><strong>ギャラリー写真全枚数反映</strong>：抜け落ちていた全国各地の様子・首長リレーの写真を全件取り込み、再読み込みで反映を確認（<code>00:50:54</code> / <code>00:59:52</code>）。さらに写真クリック時に、登録された関連URL（Instagram等）へ飛べるリンク表示が綺麗に動いていることも確認した（<code>01:06:40</code>〜<code>01:07:31</code>）。</li>
+<li><strong>タイトル・フォント・文字サイズ</strong>：トップ画像上の「4月2日 世界172カ国が〜」を手書き風・中央揃えへ調整要望（<code>00:26:49</code>）。また見出し・本文の明朝体が硬く見える点について、元サイトでは主に「フーツラ（Futura）」と「ゴラージ（Garage系）」を使っていたとIkumiさんから聞き取り、文字サイズ拡大と近似ゴシック・丸文字への切替を即時反映した（<code>00:59:52</code> / <code>01:01:59</code> / <code>01:19:06</code>）。</li>
+<li><strong>丸囲みCTA・動画2本の復活</strong>：「パートナー登録はこちらをクリック」「チャリティグッズはこちらをクリック」の丸囲み画像と改行ズレを修正し、即座に反映を確認（<code>00:52:55</code>〜<code>01:02:47</code>）。また位置ズレしていた <code>Let's join LIUB2026</code> 表記と欠落していた2本の動画を「ひとつのパズルピースから」の下に復旧し、即座に再生できる状態を確認した（<code>00:58:14</code> / <code>01:12:00</code>）。</li>
+<li><strong>最終回しの装飾</strong>：トップロゴ付近の白い縁取り飾り文字や開いた時の回転アニメーション、ギャラリー自動スライドは、本番前の比較完了を優先して最終調整へ回す整理とした（<code>00:51:46</code>、<code>01:01:04</code>、<code>01:21:17</code>）。</li>
+</ol></li>
+<li><strong>結果</strong>: 「見た目そのままなのに中身が新しくなっている」「リロードすると本当に変わっている」と、口頭で指示してAIが即直す体験をその場で共有した。</li>
+</ul>
+<h3 id="テーマ4チャリティグッズの青背景スッキリ版ハイブリッド採用と在庫確認010847012117013041013600">テーマ4：チャリティグッズの「青背景×スッキリ版」ハイブリッド採用と在庫確認（01:08:47〜01:21:17、01:30:41〜01:36:00）</h3>
+<ul>
+<li><strong>経緯</strong>: チャリティグッズページの比較で、見た目そのまま版のフォームより「ご提案版（すっきり版）」のカード・自動合計UIに強い好感が示された。</li>
+<li><strong>実践</strong>: Ikumiさん・比呂美さんから「上の写真と『LIUBチャリティGOODS』の飾りは店らしく残しつつ、下の商品一覧と注文フォームはすっきり版にして、背景は白ではなくライトアップブルーにしたい」という要望が出された（<code>01:08:47</code>〜<code>01:10:28</code>）。長田がその場で反映を進め、<code>01:30:41</code> にはブルー背景＋すっきり版UIへの切り替わりを確認（続いて写真サイズを大きく見せる調整も要請された）。 あわせて在庫確認について話し合われた：
+<ul>
+<li>比呂美さんが数えた最新状況として「ハロくまクッションはもうない」「パズルピースピンバッジ（通常版）は終了・手元の約20個弱のみ（裏ありがとう印字版は在庫あり）」と共有（<code>01:30:41</code>〜<code>01:33:38</code>）。</li>
+<li>完売商品の扱いは、写真欄を削除すると9枠（3×3）のバランスが崩れるため、<strong>写真は残して「完売」表示のままにする</strong>ことで合意した（<code>01:34:35</code>）。</li>
+<li>初期在庫数と追加仕入れ数から残数を自動計算する在庫管理の仕組みを導入する方針を話し合った（<code>01:17:36</code>〜<code>01:19:06</code>）。</li>
+</ul></li>
+<li><strong>結果</strong>: 「上部バナー・青背景＋下部スッキリ版」の型が決まり、在庫数えの手作業をシステム化する方向で一致した。</li>
+</ul>
+<h3 id="テーマ5パートナー登録写真投稿の同方針化line通知管理一覧クリックポストの整理012117014339">テーマ5：パートナー登録・写真投稿の同方針化、LINE通知・管理一覧・クリックポストの整理（01:21:17〜01:43:39）</h3>
+<ul>
+<li><strong>経緯</strong>: 3つの主要窓口（写真アップロード、パートナー登録、チャリティグッズ）の残る2画面と、受け付けた後の事務局側の回し方を整理した。</li>
+<li><strong>実践</strong>:
+<ol type="1">
+<li><strong>パートナー登録・写真アップロードのUI決定</strong>：いずれもグッズと同様に、上部ヘッダーとブルー背景を維持したまま、下の入力フォーム部分をスッキリ版（自動住所補完・無制限施設追加・<code>27_都道府県番号_タイトル</code> 自動採番）に統一することで合意（<code>01:36:00</code>〜<code>01:38:12</code>）。</li>
+<li><strong>LINEグループ＆管理一覧の要件</strong>：申込み着信を知らせる専用LINEグループを作り、掲載前の確認で「NG」「保留」「首長リレーへ移動」といった指示を文字で返せる運用を提案・合意（<code>00:34:44</code>〜<code>00:37:56</code>）。また自治体等から「4月2日指定で公開してほしい」といった依頼があるため、申込日・ステータス・希望日を一覧できる管理表/管理画面を用意し、作業員ではなく管理者として把握できるようにする方向を確認した（<code>00:39:39</code>〜<code>00:41:58</code>）。</li>
+<li><strong>クリックポスト発送の課題整理</strong>：住所CSV一括入力から宛名PDF化はできても、1件180〜185円程度のクレジットカード決済が1件ずつ必要な仕様がネックになっていることが共有された（<code>00:45:33</code>〜<code>00:49:07</code>）。住所入力支援（Computer Use等）を調査しつつ、現実的な分担（入力はAI、決済クリックは人間等）を探ることとなった。</li>
+<li><strong>寄付機能のアイデア</strong>：高尾山での見聞をきっかけに、希望人数を限定した継続会員枠や、返礼品不要でPayPay等のQRで1,000円〜3,000円を気軽に支援できる窓口案が雑談・ブレストとして出た（<code>01:24:51</code>〜<code>01:29:48</code>）。</li>
+</ol></li>
+<li><strong>結果</strong>: 3窓口のUI方針と、着信通知（LINEグループ）＋進捗一覧の運用イメージが共有された。</li>
+</ul>
+<h3 id="テーマ6スマホ実機確認テスト申込み依頼122124公開日程の確定と-pro-確認014047015242">テーマ6：スマホ実機確認・テスト申込み依頼・12/2〜12/4公開日程の確定と <code>@Pro</code> 確認（01:40:47〜01:52:42）</h3>
+<ul>
+<li><strong>経緯</strong>: 本番公開を控え、比呂美さん・Ikumiさん側でのテスト確認方法と、直前週のスケジュール調整を行った。</li>
+<li><strong>実践</strong>:
+<ul>
+<li>ステージング版から実際に申込みテストを行い、届く場所・見え方を試してもらうこと、修正要望はメール（IkumiさんCC）＋送信後LINE一報で送る流れを確認した（<code>01:40:47</code>、<code>01:44:32</code>〜<code>01:45:19</code>）。</li>
+<li>手元のスマートフォン実機で表示確認すると一部横幅がパンパンにはみ出す箇所が見つかり、今後「デザインシステム」に沿って統一整形していく説明が行われた（<code>01:43:39</code>〜<code>01:45:19</code>）。</li>
+<li>公開目標 <strong>12月4日（金・大安）</strong> に向け、<strong>12月2日（水）15:00以降</strong> に比呂美さん・Ikumiさんで修正点抽出、<strong>12月3日（木）12:00〜15:00</strong> に3名で最終準備を行う日程を確定した（<code>01:46:28</code>〜<code>01:51:20</code>）。</li>
+<li>最後に <code>あっとプロ（@Pro）</code> ページも確認し、元サイトではハロクマ画像が濃く・背景写真がぼかされていたのに対し、コピー側で濃淡・ぼかしが逆転している点を共有して終了した（<code>01:51:20</code>〜<code>01:52:42</code>）。</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="4-本日習得したスキル実践事項">4. 本日習得したスキル・実践事項</h2>
+<ol type="1">
+<li><strong>「見た目を守りながら中身を入れ替える」ハイブリッド判断</strong>
+<ul>
+<li>昔ながらのバナー・青背景という団体の顔を残しつつ、買いにくかった・打ちにくかったフォーム部分だけを新しいスッキリ版UIへ差し替える判断を実践。</li>
+<li><strong>NPO実務での意味</strong>: 長年の協力団体や閲覧者に違和感を与えずに、離脱防止・事務自動化のメリットを取り入れられる。</li>
+</ul></li>
+<li><strong>「作業員」ではなく「管理者」として検品・指示する運用感覚</strong>
+<ul>
+<li>Wixの編集画面やHTMLを直接触る代わりに、「写真がこの先入っていない」「文字が硬い」「ここは丸く」と言葉やメール（＋添付）で伝えて仕上がりを検品する流れを体験。</li>
+<li><strong>NPO実務での意味</strong>: 更新のたびに制作ツール操作へ奪われていた時間を減らし、「何を伝えたいか」「どの情報をいつ出すか」のディレクションに集中できる。</li>
+</ul></li>
+<li><strong>スマホ実機を含む比較検品とステータス管理の発想</strong>
+<ul>
+<li>PCブラウザ幅縮小とスマホ実機での見比べ、および「完売写真もレイアウト維持のため消さずに完売表示を残す」など運用面を意識したチェック観点を確認した。</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="5-累積学習年表第0回第6回">5. 累積学習年表（第0回〜第6回）</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr>
+<th style="text-align: center;">回</th>
+<th style="text-align: center;">日付</th>
+<th style="text-align: left;">学んだこと・実践内容</th>
+<th style="text-align: left;">実務・NPO運営での位置づけ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>0</strong></td>
+<td style="text-align: center;">2026-08-03</td>
+<td style="text-align: left;">AI活用の全体像、業務課題の整理、執事型AIの概念策定</td>
+<td style="text-align: left;">少人数での活動を持続可能にするための基本方針の策定。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>1</strong></td>
+<td style="text-align: center;">2026-08-04</td>
+<td style="text-align: left;">ChatGPTプロジェクト機能、NotebookLM基礎、NPO活動資料の投入実習</td>
+<td style="text-align: left;">既存資料（PDF・Web）から要約や発信文面を生成する試行。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>2</strong></td>
+<td style="text-align: center;">2026-08-16</td>
+<td style="text-align: left;">Mac内ファイル検索、Typeless（スマホ版）導入、AIへの質問順序</td>
+<td style="text-align: left;">文字入力や検索作業にAIを取り入れるワークフローの検討。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>3</strong></td>
+<td style="text-align: center;">2026-09-02</td>
+<td style="text-align: left;">ChatGPTデスクトップアプリ導入、Mac内ファイル整理、スクショ自動命名、メモリ指定</td>
+<td style="text-align: left;">ローカル環境の整備と一時ファイル・画像整理の試行。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;">2026-09-09</td>
+<td style="text-align: left;">Mac版Typeless設定、写真ダイジェスト試作（17ページ出力）、Wix写真DB確認</td>
+<td style="text-align: left;">写真ダイジェスト作成の試作。「私の時代になった」という手応えの確認。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>5</strong></td>
+<td style="text-align: center;">2026-11-16</td>
+<td style="text-align: left;">バックオフィス業務整理（Wix/Excel/Salesforce/請求書）、写真命名規則確認、Wixログイン確認</td>
+<td style="text-align: left;">業務データの分散状況を整理し、自動化とエージェント連携の検討を開始。</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>6</strong></td>
+<td style="text-align: center;"><strong>2026-11-29</strong><br>（今回）</td>
+<td style="text-align: left;"><strong>ステージング環境でのライブ修正体験、UIハイブリッド決定（青背景×スッキリ版）、お名前.com認証情報存在確認、12/2〜12/4公開日程合意、LINE通知・在庫・クリックポストの要件整理</strong></td>
+<td style="text-align: left;"><strong>脱Wix新サイトへの本番切替に向けた実践的検品。作業員から管理者への役割転換と、12月4日大安公開目標に向けた工程確定。</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="6-これからの進め方次回合意事項">6. これからの進め方＆次回合意事項</h2>
+<h3 id="確定スケジュール12月4日公開目標">確定スケジュール（12月4日公開目標）</h3>
+<ul>
+<li><strong>12月2日（水）15:00以降（午後〜夕方）</strong>：比呂美さん・Ikumiさんのお二人でサイト全体を確認し、修正点の最終ピックアップを実施。</li>
+<li><strong>12月3日（木）12:00〜15:00（Google Meet）</strong>：3名で最終準備・調整ミーティングを実施。</li>
+<li><strong>12月4日（金・大安・目標）</strong>：<code>happy-autism.com</code> の本番公開（DNS切り替え）を目標とする。</li>
+</ul>
+<h3 id="担当別アクション項目">担当別アクション項目</h3>
+<h4 id="長田側">長田側</h4>
+<ul>
+<li><strong>会話上の約束</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />グッズ写真の拡大表示調整、オーティズムとはセクション・飾り文字・回転アニメーション・自動スライド・<code>@Pro</code> ハロクマ濃淡/ぼかし逆転・スマホはみ出し等のデザイン調整。</label></li>
+<li><label><input type="checkbox" />完売在庫反映（ハロクマクッション等）、パートナー登録・写真アップロードの青背景スッキリ版統合（注記：一部UI改修はセッション終盤〜直後にステージング反映済み）。</label></li>
+<li><label><input type="checkbox" />申込み通知および「NG / 保留 / 首長分類」等のやり取りができる専用LINEグループ・管理一覧（管理ページ）の用意。</label></li>
+<li><label><input type="checkbox" />クリックポスト住所一括入力のAI支援可否調査。</label></li>
+<li><label><input type="checkbox" />本セッションのまとめの送付。</label></li>
+</ul></li>
+<li><strong>編集上の確認提案</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />12月4日のDNS切り替え前に、さくらインターネット側メールレコード（<code>MX</code> / <code>mail</code>）等の疎通に影響が出ない設定を最終確認する。</label></li>
+<li><label><input type="checkbox" /><code>/api/submit</code> と Google スプレッドシート（<code>GAS_WEBHOOK_URL</code>）の本番接続テスト・初期在庫数値の登録を12月3日までに完了させる。</label></li>
+</ul></li>
+</ul>
+<h4 id="比呂美さん側">比呂美さん側</h4>
+<ul>
+<li><strong>会話上の約束</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />探していた受け取り済みデータ・修正要望・差し替え写真（首長リレー、グッズ情報、ロゴ、@Pro画像等）をメール（IkumiさんCC）で送信し、LINEで「送りました」と一報入れる。</label></li>
+<li><label><input type="checkbox" />ステージング環境のフォームからテスト申込みを試してみる。</label></li>
+<li><label><input type="checkbox" />12月2日午後にIkumiさんと確認し、12月3日 12:00〜15:00 のGoogle Meetへ参加する。</label></li>
+</ul></li>
+<li><strong>編集上の確認提案</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />見つかったお名前.comのID・パスワードで、設定を変えずにログインできるかだけ事前に確認しておく。</label></li>
+<li><label><input type="checkbox" />チャリティグッズ各品目の現在在庫数の一覧を整理しておく。</label></li>
+</ul></li>
+</ul>
+<h4 id="ikumiさん側">Ikumiさん側</h4>
+<ul>
+<li><strong>会話上の約束</strong>:
+<ul class="task-list">
+<li><label><input type="checkbox" />ステージング版の操作・スマートフォン表示確認を行い、気づいた点をメールまたは比呂美さんとまとめて連絡する。</label></li>
+<li><label><input type="checkbox" />12月2日 15:00以降の確認作業、および 12月3日 12:00〜15:00 のGoogle Meetへ参加する。</label></li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="7-コーチング4段階ロードマップ">7. コーチング4段階ロードマップ</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr>
+<th style="text-align: center;">段階</th>
+<th style="text-align: left;">目標</th>
+<th style="text-align: left;">主な内容</th>
+<th style="text-align: left;">進捗状況</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>ステップ1</strong><br>環境構築と基本操作</td>
+<td style="text-align: left;">AI利用の環境整備と認知負荷の軽減</td>
+<td style="text-align: left;">・ChatGPT / 音声入力の定着<br>・Google Meetでの画面共有とレビュー</td>
+<td style="text-align: left;"><strong>達成済み</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>ステップ2</strong><br>単一業務のAI代行</td>
+<td style="text-align: left;">個別事務作業におけるAI活用</td>
+<td style="text-align: left;">・文章・台本作成支援<br>・写真ダイジェスト試作<br>・メール検索・抽出</td>
+<td style="text-align: left;"><strong>実践定着中</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>ステップ3</strong><br>ツール連携とパイプライン化<br>（★現在地）</td>
+<td style="text-align: left;">複数ツールと新Webサイトをまたぐ自動連携</td>
+<td style="text-align: left;">・Cloudflare Pages新サイト構築・ライブ改修<br>・フォーム自動計算・<code>27_番号_施設名</code>自動採番UI<br>・シート・管理一覧・LINE通知・在庫連携・DNS移行</td>
+<td style="text-align: left;"><strong>ステージング検証中／12月4日公開目標</strong><br>（※本番DNS切替および台帳・LINE通知・自動在庫連動は12/3最終準備を経て本番化予定）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>ステップ4</strong><br>自立組織運用</td>
+<td style="text-align: left;">要件指示と検品を中心とする運用</td>
+<td style="text-align: left;">・管理ページ（進捗一覧）での状況把握<br>・専用LINEグループでのNG/保留判定<br>・年明け以降に本人達から直接ChatGPTへ指示する体制</td>
+<td style="text-align: left;"><strong>運用移行開始</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="8-残された課題と懸念">8. 残された課題と懸念</h2>
+<h3 id="今回新たに明確になった課題">今回新たに明確になった課題</h3>
+<ol type="1">
+<li><strong>スマホ実機表示のはみ出し・レスポンシブ仕上げ</strong>: PC幅縮小では気づきにくいスマホ実機でのはみ出しが一部見つかっており、デザインシステムに基づく調整が必要。</li>
+<li><strong>デザイン再現の微調整箇所</strong>: トップの「LIGHT IT UP BLUE」縁取り飾り文字・アニメーション、全国各地ギャラリーの自動スライド、グッズのマグネット等一部画像のトリミング、<code>@Pro</code> のハロクマ濃淡と背景ぼかし反転など、見た目の詰めの修正が残っている。</li>
+<li><strong>実運用パイプラインの本番結合（在庫・管理表・LINE・クリックポスト）</strong>: 在庫初期値の確定と自動減算テスト、申込み着信LINEグループと管理一覧（4月2日指定公開等のメモ欄含む）の本番接続、クリックポストの1件ごと決済制約を踏まえた住所展開支援の検証が必要。</li>
+</ol>
+<h3 id="継続中の課題">継続中の課題</h3>
+<ol type="1">
+<li><strong>12月4日DNS切り替え時のメール・移行安全性</strong>: お名前.comでのネームサーバー切り替え時に既存メールへ影響を出さない事前検証と、安定稼働後のWix契約整理。</li>
+<li><strong>訪問支援事業（<code>@Pro</code>）の要配慮個人情報管理</strong>: 年内の本サイト公開が落ち着いた段階で、個人情報を含む事務書類のローカル暗号化・保護設計を進める。</li>
+</ol>
+<hr />
+<h2 id="9-記録について">9. 記録について</h2>
+<p>Google Meetの文字起こしをもとにまとめました。会話中の私的な話題や一部雑談は記録から除外しています。また、本番ドメイン切り替えや裏側連携（スプレッドシート・在庫計算・LINE通知等）は12月4日の公開に向けて順次整えていく予定です。</p>
+<hr />
+<h2 id="10-印象に残った発言">10. 印象に残った発言</h2>
+<blockquote>
+<p><strong>「いつも作業員じゃダメだってことですね。」</strong><br />
+── 00:42:51 Ikumiさん<br />
+（※手動で日付や投稿を辿って転記するのではなく、AIや管理一覧に任せて「確認・判断する管理者」に回る説明を受けての気づき。）</p>
+</blockquote>
+<blockquote>
+<p><strong>「これ見た目はそのままだけど中身が全然違うんですもんね。すごい。」</strong><br />
+── 00:59:52 Ikumiさん<br />
+（※指摘した写真追加や文字サイズ拡大が、リロードするだけですぐステージング画面へ反映された場面での感想。）</p>
+</blockquote>
+<blockquote>
+<p><strong>「これですよ。やりたかったのはみたいな感じです。」</strong><br />
+── 01:10:28 Ikumiさん<br />
+（※チャリティグッズページで、上部の親しみやすい飾りやブルー背景を活かしつつ注文部分をスッキリ版カードへ切り替える方針が決まった場面。）</p>
+</blockquote>
+<blockquote>
+<p><strong>「それがもうもうなんか探し物しなくていいから嬉しい。うん。この写真どこから来たっけとかもやらなくていいから。」</strong><br />
+── 01:38:12 比呂美さん<br />
+（※写真アップロード時に都道府県番号とタイトルからファイル名が自動採番される仕組みについて語った場面。）</p>
+</blockquote>
+</article><div class="footer">© osAKen.ai / NEXTBOOK株式会社</div></main></body></html>
